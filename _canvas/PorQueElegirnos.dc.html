@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Por Qué Elegirnos | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Por Qué Elegirnos">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152248_368ab67e-7fca-456a-8837-0ada36b40089.png" alt="Torre de control y terminal al atardecer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 700px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Por Qué Elegirnos</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0;">Un solo socio para todo el ecosistema aeronáutico.</h1>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 700px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Why Us</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0;">One partner for the whole aviation ecosystem.</h1>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">Visión integral</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Un solo socio para todo el ecosistema: espacio aéreo, terminal, equipaje y operaciones en tierra.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Ejecución rápida</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Proyectos llave en mano con puesta en marcha en semanas y cero inversión inicial en nuestros programas de monetización.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Experiencia regional</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Tecnología de clase mundial adaptada a la realidad operativa, regulatoria y económica de América Latina.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Confianza</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Seguridad de nivel bancario, cumplimiento OACI/IATA y respeto absoluto por la soberanía de cada Estado.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px; grid-column: 1 / -1;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">05</div>
+        <h4 style="color: var(--color-accent-800);">Legado</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Transferencia de conocimiento y capacitación de la fuerza laboral local en cada proyecto.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin: 64px 0 42px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Agende una reunión</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">End-to-end vision</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">One partner for the whole ecosystem: airspace, terminal, baggage and ground operations.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Fast execution</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Turnkey projects live within weeks, and zero upfront investment in our monetization programs.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Regional expertise</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">World-class technology adapted to Latin America's operational, regulatory and economic reality.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Trust</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Bank-grade security, ICAO/IATA compliance and absolute respect for each State's sovereignty.</p>
+      </div>
+      <div class="card blueprint" style="padding: 32px; grid-column: 1 / -1;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">05</div>
+        <h4 style="color: var(--color-accent-800);">Legacy</h4>
+        <p style="font-size: 15px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Knowledge transfer and local workforce training on every project.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin: 64px 0 42px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Book a meeting</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Latam Aero Services | Soluciones aeronáuticas integrales para América Latina</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Inicio ES">
+
+  <nav style="position: sticky; top: 0; z-index: 50; background: #011a3a; border-bottom: 1px solid rgba(232,163,61,0.35);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 24px; height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px;">
+      <a href="Inicio.dc.html" style="display: flex; align-items: center;"><img src="../assets/logo.png" alt="Latam Aero Services" style="height: 52px; display: block;"></a>
+      <div style="display: flex; align-items: center; gap: 28px;">
+        <a href="Inicio.dc.html" style="color: #e8a33d; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading); font-weight: 600;">Inicio</a>
+        <a href="QuienesSomos.dc.html" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">Quiénes Somos</a>
+        <a href="#soluciones" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">Soluciones</a>
+        <a href="PorQueElegirnos.dc.html" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">Por Qué Elegirnos</a>
+        <a href="Contacto.dc.html" style="color: #011a3a; background: #e8a33d; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading); font-weight: 600; padding: 9px 18px;" style-hover="background: #f4cf8e;">Contacto</a>
+        <div style="display: flex; border: 1px solid rgba(255,255,255,0.3);">
+          <button onClick="{{ setEs }}" style="background: #e8a33d; color: #011a3a; border: none; font-family: var(--font-heading); font-weight: 600; font-size: 13px; padding: 5px 10px; cursor: pointer;">ES</button>
+          <button onClick="{{ setEn }}" style="background: transparent; color: #ffffff; border: none; font-family: var(--font-heading); font-size: 13px; padding: 5px 10px; cursor: pointer;" style-hover="color: #e8a33d;">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header style="position: relative; background: #011a3a;">
+    <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_df8c7d3f-ec5f-48e4-8fed-f4607399e028.png" alt="Avión comercial sobre nubes al atardecer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.94) 0%, rgba(1,26,58,0.72) 45%, rgba(1,26,58,0.3) 100%);"></div>
+    <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 120px 24px 130px;">
+      <div style="max-width: 720px;">
+        <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;">
+          <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+          <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Latam Aero Services</span>
+        </div>
+        <h1 style="color: #ffffff; font-size: 62px; line-height: 1.05; margin: 0 0 22px;">El cielo de América Latina, gestionado con tecnología de clase mundial.</h1>
+        <p style="color: rgba(255,255,255,0.85); font-size: 18px; line-height: 1.6; max-width: 620px; margin: 0 0 34px;">Somos el socio integral de gobiernos, autoridades aeronáuticas, aeropuertos y aerolíneas: modernizamos el espacio aéreo, digitalizamos las terminales y optimizamos cada etapa de la operación, desde el sobrevuelo hasta la banda de equipaje.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#soluciones" class="blueprint" style="background: #e8a33d; color: #011a3a; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 14px 28px; border-color: transparent;" style-hover="background: #f4cf8e;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Conozca nuestras soluciones</a>
+          <a href="Contacto.dc.html" style="border: 1px solid rgba(255,255,255,0.5); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 14px 28px;" style-hover="border-color: #e8a33d; color: #e8a33d;">Agende una reunión</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">Quiénes somos</h6>
+      <h2 style="font-size: 38px; color: var(--color-accent-800);">Soluciones aeronáuticas integrales para América Latina.</h2>
+      <a href="QuienesSomos.dc.html" style="display: inline-block; margin-top: 12px; font-family: var(--font-heading); font-weight: 600; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700); border-bottom: 2px solid var(--color-accent-2);">Conozca la empresa →</a>
+    </div>
+    <p style="font-size: 18px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">Latam Aero Services (LAS) es una empresa especializada en soluciones aeronáuticas integrales para América Latina. Combinamos consultoría estratégica, tecnología de última generación y gestión de proyectos llave en mano para que cada país y cada aeropuerto obtengan el máximo valor de su infraestructura aérea, con pleno cumplimiento de la normativa internacional de la OACI y la IATA.</p>
+  </section>
+
+  <section id="soluciones" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px;">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 40px;">
+      <h2 style="font-size: 38px; margin: 0; color: var(--color-accent-800);">Nuestras soluciones</h2>
+      <span style="font-family: var(--font-heading); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-600);">Cuatro líneas de servicio · Un solo socio</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="9" ry="3.5"></ellipse><circle cx="12" cy="12" r="1.2" fill="var(--color-accent-2-600)"></circle></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 01</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Monetización del Espacio Aéreo</h3>
+        <p class="card-body">Convierta el tránsito aéreo internacional que ya cruza su espacio aéreo en ingresos sostenibles para el Estado, sin inversión inicial y con resultados en semanas.</p>
+        <a href="MonetizacionEspacioAereo.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">Ver solución →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><rect x="2.5" y="4" width="19" height="12.5" rx="1"></rect><line x1="12" y1="16.5" x2="12" y2="20"></line><line x1="8" y1="20" x2="16" y2="20"></line></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 02</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Tecnología Aeroportuaria</h3>
+        <p class="card-body">Sistemas de información de vuelos, procesamiento común de pasajeros, autoservicio, biometría y gestión inteligente de recursos para terminales más ágiles.</p>
+        <a href="TecnologiaAeroportuaria.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">Ver solución →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><rect x="6" y="7" width="12" height="13" rx="1"></rect><path d="M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7"></path><line x1="9.5" y1="11" x2="9.5" y2="16"></line><line x1="14.5" y1="11" x2="14.5" y2="16"></line></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 03</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Sistemas de Equipaje</h3>
+        <p class="card-body">Diseño, integración y mantenimiento de sistemas automatizados de manejo de equipaje, del check-in a la bodega del avión.</p>
+        <a href="SistemasEquipaje.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">Ver solución →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><path d="M3 14h13l4-4"></path><path d="M3 14l2.5 4h11"></path><circle cx="8" cy="20" r="1.6"></circle><circle cx="14.5" cy="20" r="1.6"></circle></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 04</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Servicios en Tierra</h3>
+        <p class="card-body">Operaciones de rampa, atención al pasajero, carga y servicios especializados bajo estándares internacionales.</p>
+        <a href="ServiciosEnTierra.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">Ver solución →</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 76px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;">
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">360°</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Cobertura del espacio aéreo mediante receptores terrestres, multilateración y fuentes de datos satelitales.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">+99 %</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">De precisión en la identificación y facturación de tarifas de sobrevuelo, impulsada por inteligencia artificial.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">0</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Inversión inicial para el Estado en nuestros programas de monetización.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">OACI · IATA</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Cumplimiento total con la normativa internacional y con las tarifas oficialmente publicadas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 100px 24px; text-align: center;">
+    <h2 style="font-size: 42px; max-width: 760px; margin: 0 auto 18px; color: var(--color-accent-800);">Su espacio aéreo y sus aeropuertos son activos estratégicos. Nosotros los convertimos en resultados.</h2>
+    <p style="font-size: 18px; color: var(--color-neutral-700); margin: 0 0 34px;">Hablemos.</p>
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Agende una reunión</a>
+  </section>
+
+  <footer style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;">
+      <div>
+        <img src="../assets/logo.png" alt="Latam Aero Services" style="height: 56px; display: block; margin-bottom: 18px;">
+        <p style="color: rgba(255,255,255,0.65); font-size: 14px; line-height: 1.6; max-width: 360px; margin: 0;">Soluciones aeronáuticas integrales para América Latina, con pleno cumplimiento de la normativa OACI e IATA.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <h6 style="color: #e8a33d; margin-bottom: 6px;">Sitio</h6>
+        <a href="QuienesSomos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Quiénes Somos</a>
+        <a href="#soluciones" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Soluciones</a>
+        <a href="PorQueElegirnos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Por Qué Elegirnos</a>
+        <a href="Contacto.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Contacto</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <h6 style="color: #e8a33d; margin-bottom: 6px;">Contacto</h6>
+        <a href="mailto:info@latamaero.ae" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">info@latamaero.ae</a>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.12);">
+      <div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; color: rgba(255,255,255,0.45); font-size: 13px;">© 2026 Latam Aero Services. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Home EN">
+
+  <nav style="position: sticky; top: 0; z-index: 50; background: #011a3a; border-bottom: 1px solid rgba(232,163,61,0.35);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 24px; height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px;">
+      <a href="Inicio.dc.html" style="display: flex; align-items: center;"><img src="../assets/logo.png" alt="Latam Aero Services" style="height: 52px; display: block;"></a>
+      <div style="display: flex; align-items: center; gap: 28px;">
+        <a href="Inicio.dc.html" style="color: #e8a33d; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading); font-weight: 600;">Home</a>
+        <a href="QuienesSomos.dc.html" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">About Us</a>
+        <a href="#soluciones" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">Solutions</a>
+        <a href="PorQueElegirnos.dc.html" style="color: #ffffff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading);" style-hover="color: #e8a33d;">Why Us</a>
+        <a href="Contacto.dc.html" style="color: #011a3a; background: #e8a33d; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-heading); font-weight: 600; padding: 9px 18px;" style-hover="background: #f4cf8e;">Contact</a>
+        <div style="display: flex; border: 1px solid rgba(255,255,255,0.3);">
+          <button onClick="{{ setEs }}" style="background: transparent; color: #ffffff; border: none; font-family: var(--font-heading); font-size: 13px; padding: 5px 10px; cursor: pointer;" style-hover="color: #e8a33d;">ES</button>
+          <button onClick="{{ setEn }}" style="background: #e8a33d; color: #011a3a; border: none; font-family: var(--font-heading); font-weight: 600; font-size: 13px; padding: 5px 10px; cursor: pointer;">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header style="position: relative; background: #011a3a;">
+    <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_df8c7d3f-ec5f-48e4-8fed-f4607399e028.png" alt="Commercial aircraft above clouds at sunset" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.94) 0%, rgba(1,26,58,0.72) 45%, rgba(1,26,58,0.3) 100%);"></div>
+    <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 120px 24px 130px;">
+      <div style="max-width: 720px;">
+        <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;">
+          <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+          <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Latam Aero Services</span>
+        </div>
+        <h1 style="color: #ffffff; font-size: 62px; line-height: 1.05; margin: 0 0 22px;">Latin America's skies, managed with world-class technology.</h1>
+        <p style="color: rgba(255,255,255,0.85); font-size: 18px; line-height: 1.6; max-width: 620px; margin: 0 0 34px;">We are the end-to-end partner for governments, civil aviation authorities, airports and airlines: we modernize airspace, digitalize terminals and optimize every stage of the operation — from overflight to the baggage carousel.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#soluciones" class="blueprint" style="background: #e8a33d; color: #011a3a; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 14px 28px; border-color: transparent;" style-hover="background: #f4cf8e;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Explore our solutions</a>
+          <a href="Contacto.dc.html" style="border: 1px solid rgba(255,255,255,0.5); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 14px 28px;" style-hover="border-color: #e8a33d; color: #e8a33d;">Book a meeting</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">About us</h6>
+      <h2 style="font-size: 38px; color: var(--color-accent-800);">End-to-end aviation solutions for Latin America.</h2>
+      <a href="QuienesSomos.dc.html" style="display: inline-block; margin-top: 12px; font-family: var(--font-heading); font-weight: 600; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700); border-bottom: 2px solid var(--color-accent-2);">Meet the company →</a>
+    </div>
+    <p style="font-size: 18px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">Latam Aero Services (LAS) specializes in comprehensive aviation solutions for Latin America. We combine strategic consulting, state-of-the-art technology and turnkey project delivery so that every country and every airport extracts maximum value from its air infrastructure, in full compliance with ICAO and IATA international standards.</p>
+  </section>
+
+  <section id="soluciones" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px;">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 40px;">
+      <h2 style="font-size: 38px; margin: 0; color: var(--color-accent-800);">Our solutions</h2>
+      <span style="font-family: var(--font-heading); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-600);">Four service lines · One partner</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="9" ry="3.5"></ellipse><circle cx="12" cy="12" r="1.2" fill="var(--color-accent-2-600)"></circle></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 01</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Airspace Monetization</h3>
+        <p class="card-body">Turn the international traffic already crossing your airspace into sustainable revenue for the State — no upfront investment, results within weeks.</p>
+        <a href="MonetizacionEspacioAereo.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">View solution →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><rect x="2.5" y="4" width="19" height="12.5" rx="1"></rect><line x1="12" y1="16.5" x2="12" y2="20"></line><line x1="8" y1="20" x2="16" y2="20"></line></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 02</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Airport Technology</h3>
+        <p class="card-body">Flight information systems, common-use passenger processing, self-service, biometrics and intelligent resource management for faster terminals.</p>
+        <a href="TecnologiaAeroportuaria.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">View solution →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><rect x="6" y="7" width="12" height="13" rx="1"></rect><path d="M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7"></path><line x1="9.5" y1="11" x2="9.5" y2="16"></line><line x1="14.5" y1="11" x2="14.5" y2="16"></line></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 03</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Baggage Handling Systems</h3>
+        <p class="card-body">Design, integration and maintenance of automated baggage handling systems, from check-in to aircraft loading.</p>
+        <a href="SistemasEquipaje.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">View solution →</a>
+      </div>
+      <div class="card blueprint" style="padding: 32px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-2-600)" stroke-width="1.5" style="margin-bottom: 18px;"><path d="M3 14h13l4-4"></path><path d="M3 14l2.5 4h11"></path><circle cx="8" cy="20" r="1.6"></circle><circle cx="14.5" cy="20" r="1.6"></circle></svg>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 04</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">Ground Handling</h3>
+        <p class="card-body">Ramp operations, passenger services, cargo and specialized services under international standards.</p>
+        <a href="ServiciosEnTierra.dc.html" style="font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--color-accent-700);" style-hover="color: var(--color-accent-2-600);">View solution →</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 76px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;">
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">360°</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Airspace visibility through ground receivers, multilateration and satellite data sources.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">99 %+</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Accuracy in overflight fee identification and billing, powered by artificial intelligence.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">0</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Upfront investment for the State in our monetization programs.</p>
+      </div>
+      <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 46px; color: #e8a33d; line-height: 1;">ICAO · IATA</div>
+        <p style="color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.55; margin: 12px 0 0;">Full compliance with international standards and officially published tariffs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 100px 24px; text-align: center;">
+    <h2 style="font-size: 42px; max-width: 760px; margin: 0 auto 18px; color: var(--color-accent-800);">Your airspace and your airports are strategic assets. We turn them into results.</h2>
+    <p style="font-size: 18px; color: var(--color-neutral-700); margin: 0 0 34px;">Let's talk.</p>
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Book a meeting</a>
+  </section>
+
+  <footer style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;">
+      <div>
+        <img src="../assets/logo.png" alt="Latam Aero Services" style="height: 56px; display: block; margin-bottom: 18px;">
+        <p style="color: rgba(255,255,255,0.65); font-size: 14px; line-height: 1.6; max-width: 360px; margin: 0;">End-to-end aviation solutions for Latin America, in full ICAO and IATA compliance.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <h6 style="color: #e8a33d; margin-bottom: 6px;">Site</h6>
+        <a href="QuienesSomos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">About Us</a>
+        <a href="#soluciones" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Solutions</a>
+        <a href="PorQueElegirnos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Why Us</a>
+        <a href="Contacto.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Contact</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <h6 style="color: #e8a33d; margin-bottom: 6px;">Contact</h6>
+        <a href="mailto:info@latamaero.ae" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">info@latamaero.ae</a>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.12);">
+      <div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; color: rgba(255,255,255,0.45); font-size: 13px;">© 2026 Latam Aero Services. All rights reserved.</div>
+    </div>
+  </footer>
+</div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

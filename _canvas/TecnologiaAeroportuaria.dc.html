@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Tecnología Aeroportuaria | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Tecnología Aeroportuaria">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152156_008909f6-f070-4acb-a155-586b26403644.png" alt="Kioscos self-service y puertas biométricas" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solución 02 · Tecnología Aeroportuaria</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">Terminales inteligentes: más pasajeros, menos filas, mejores decisiones.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">Con un tráfico de pasajeros que se duplicará en las próximas dos décadas, los aeropuertos de la región enfrentan una presión creciente sobre su infraestructura. Construir nuevas terminales cuesta miles de millones; la alternativa inteligente es la tecnología. LAS digitaliza la operación aeroportuaria de punta a punta, aumentando la capacidad sin ampliar los edificios y mejorando la experiencia de cada pasajero.</p>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solution 02 · Airport Technology</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">Smart terminals: more passengers, shorter queues, better decisions.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">With passenger traffic expected to double over the next two decades, the region's airports face growing pressure on their infrastructure. New terminals cost billions; the smart alternative is technology. LAS digitalizes airport operations end to end, increasing capacity without expanding buildings and improving every passenger's experience.</p>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 48px;">
+    <div style="display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start; margin-bottom: 56px;">
+      <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Sistema de información aeroportuaria</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">AIMS / AODB</h3>
+        <p class="card-body" style="margin-bottom: 0;">El corazón operativo del aeropuerto: una base de datos central que gestiona los vuelos estacionales, diarios y en tiempo real, junto con los recursos físicos asignados (mostradores de check-in, puertas, puestos de estacionamiento, bandas de equipaje). Se actualiza automáticamente con datos de aerolíneas, agentes de handling y sistemas externos, y alimenta a los demás sistemas del aeropuerto: pantallas de información, manejo de equipaje y facturación.</p>
+      </div>
+      <div class="blueprint duotone" style="align-self: stretch;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_19961166-3ed6-4f50-b9cd-dfc2fc324b16.png" alt="Pantallas de información de vuelos en terminal" style="width: 100%; height: 100%; object-fit: cover; display: block; min-height: 280px;">
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Pantallas de información de vuelos (FIDS)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Sistemas de visualización que distribuyen información clara y en tiempo real en toda la terminal: salidas, llegadas, check-in, embarque y retiro de equipaje. Administración simplificada desde cualquier estación de trabajo, plantillas personalizables con la marca del aeropuerto y capacidad de generar ingresos adicionales mediante publicidad dirigida. Diseño de alta disponibilidad con más de 99,9 % de tiempo en servicio.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Procesamiento común de pasajeros (CUPPS)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Plataforma conforme a los estándares de la IATA que permite a todas las aerolíneas compartir mostradores de check-in, puertas de embarque y periféricos (impresoras de pases de abordar y etiquetas de equipaje, lectores biométricos y de documentos). Reduce los costos de operación, optimiza el uso de la terminal y permite integrar nuevas aerolíneas con rapidez.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Autoservicio: kioscos de check-in y bag drop</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Kioscos de uso común que permiten al pasajero hacer check-in e imprimir su pase de abordar en menos de un minuto, pesar y etiquetar su equipaje, y pagar servicios adicionales. Una misma infraestructura compartida entre aerolíneas que multiplica la capacidad de la terminal sin ampliar su superficie y libera a los agentes para tareas de mayor valor.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Biometría: viaje sin documentos</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Identidad biométrica que vincula de forma segura el pasaporte, el pase de abordar y el rostro del pasajero. El pasajero se registra una sola vez — en un kiosco, un mostrador o desde su casa con una selfie — y luego avanza por el aeropuerto con un simple escaneo facial: entrega de equipaje, seguridad, salas VIP y embarque. Tiempo promedio de reconocimiento inferior a un segundo; filas reducidas o eliminadas y embarques más puntuales.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Control y trazabilidad de pasajeros</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Suite de software para el control de acceso, la localización y el seguimiento de los flujos de pasajeros en la terminal, en cumplimiento de la normativa de protección de datos. Valida pases de abordar en puertas automáticas, escáneres fijos o móviles; impide accesos no autorizados a zonas restringidas; y entrega estadísticas operativas para optimizar los puntos de control de seguridad.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Gestión inteligente de recursos fijos</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Optimización de la asignación de puestos de estacionamiento, puertas, mostradores y bandas mediante indicadores de desempeño ponderados: maximizar aeronaves en posiciones de contacto, minimizar remolques, ajustar la capacidad de las salas al volumen de pasajeros. Planificación hasta 365 días por adelantado con datos en tiempo real, y resolución de conflictos con una visión completa tipo Gantt de toda la operación.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin: 64px 0 42px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Solicite un diagnóstico tecnológico de su terminal</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 48px;">
+    <div style="display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start; margin-bottom: 56px;">
+      <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div class="card-kicker" style="color: var(--color-accent-2-700);">Airport Information Management System</div>
+        <h3 class="card-title" style="color: var(--color-accent-800);">AIMS / AODB</h3>
+        <p class="card-body" style="margin-bottom: 0;">The airport's operational heart: a central database managing seasonal, daily and real-time flights together with the physical resources assigned to them (check-in counters, gates, stands, baggage belts). It updates automatically with data from airlines, handling agents and external systems, and feeds every other airport system: information displays, baggage handling and billing.</p>
+      </div>
+      <div class="blueprint duotone" style="align-self: stretch;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_19961166-3ed6-4f50-b9cd-dfc2fc324b16.png" alt="Flight information display screens in terminal" style="width: 100%; height: 100%; object-fit: cover; display: block; min-height: 280px;">
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Flight Information Display System (FIDS)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Display systems that distribute clear, real-time information throughout the terminal: departures, arrivals, check-in, boarding and baggage claim. Simple administration from any workstation, customizable templates carrying the airport's brand, and additional revenue potential through targeted advertising. High-availability design with over 99.9% uptime.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Common Use Passenger Processing (CUPPS)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">An IATA-standard platform that lets all airlines share check-in desks, boarding gates and peripherals (boarding pass and bag tag printers, biometric and document readers). It lowers operating costs, optimizes terminal usage and enables rapid onboarding of new airlines.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Self-service: check-in and bag drop kiosks</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Common-use kiosks that let passengers check in and print a boarding pass in under a minute, weigh and tag their own bags, and pay for ancillary services. A single shared infrastructure that multiplies terminal capacity without expanding floor space and frees agents for higher-value tasks.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Biometrics: document-free travel</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">A biometric identity that securely links the passenger's passport, boarding pass and face. Passengers enroll once — at a kiosk, a counter or from home with a selfie — and then move through the airport with a simple face scan: bag drop, security, lounges and boarding. Average recognition time under one second; queues reduced or eliminated and more punctual departures.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Passenger control and tracking</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">A software suite for access control, location and passenger-flow tracking across the terminal, in compliance with data protection regulations. It validates boarding passes at automatic gates and fixed or handheld scanners, prevents unauthorized access to restricted areas, and delivers operational statistics to optimize security checkpoints.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Intelligent fixed resource management</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Optimized allocation of stands, gates, counters and belts driven by weighted performance indicators: maximize aircraft at contact stands, minimize towing, match lounge capacity to passenger volumes. Planning up to 365 days in advance with real-time data, and conflict resolution with a complete Gantt-style view of the whole operation.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin: 64px 0 42px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Request a technology assessment of your terminal</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

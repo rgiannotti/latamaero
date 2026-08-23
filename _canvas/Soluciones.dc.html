@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Soluciones | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Soluciones">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="background: #011a3a;">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 84px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Soluciones</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0 0 18px;">Cuatro líneas de servicio. Un solo socio integral.</h1>
+      <p style="color: rgba(255,255,255,0.8); font-size: 18px; line-height: 1.6; margin: 0;">Del espacio aéreo a la terminal, del equipaje a la rampa: soluciones llave en mano con cumplimiento OACI e IATA.</p>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solutions</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0 0 18px;">Four service lines. One end-to-end partner.</h1>
+      <p style="color: rgba(255,255,255,0.8); font-size: 18px; line-height: 1.6; margin: 0;">From airspace to terminal, from baggage to ramp: turnkey solutions in full ICAO and IATA compliance.</p>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 96px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+  <a href="MonetizacionEspacioAereo.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_cfee9d4d-dbb9-4172-b016-ffd86c23b145.png" alt="Sala de vigilancia radar" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 01</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Monetización del Espacio Aéreo</h3>
+      <p class="card-body" style="margin-bottom: 0;">Convierta el tránsito aéreo internacional que ya cruza su espacio aéreo en ingresos sostenibles para el Estado, sin inversión inicial y con resultados en semanas.</p>
+    </div>
+  </a>
+  <a href="TecnologiaAeroportuaria.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152156_008909f6-f070-4acb-a155-586b26403644.png" alt="Kioscos self-service y biometría" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 02</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Tecnología Aeroportuaria</h3>
+      <p class="card-body" style="margin-bottom: 0;">Sistemas de información de vuelos, procesamiento común de pasajeros, autoservicio, biometría y gestión inteligente de recursos para terminales más ágiles.</p>
+    </div>
+  </a>
+  <a href="SistemasEquipaje.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_346aaddd-0ec9-4c20-8ded-f04ca8ddcdef.png" alt="Sistema automatizado de clasificación de maletas" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 03</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Sistemas de Equipaje</h3>
+      <p class="card-body" style="margin-bottom: 0;">Diseño, integración y mantenimiento de sistemas automatizados de manejo de equipaje, del check-in a la bodega del avión.</p>
+    </div>
+  </a>
+  <a href="ServiciosEnTierra.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152222_ba760eb2-a990-481e-a267-67ca605e96d6.png" alt="Personal de rampa recibiendo aeronave" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solución 04</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Servicios en Tierra</h3>
+      <p class="card-body" style="margin-bottom: 0;">Operaciones de rampa, atención al pasajero, carga y servicios especializados bajo estándares internacionales.</p>
+    </div>
+  </a>
+</section>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 96px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+  <a href="MonetizacionEspacioAereo.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_cfee9d4d-dbb9-4172-b016-ffd86c23b145.png" alt="Radar surveillance room" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 01</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Airspace Monetization</h3>
+      <p class="card-body" style="margin-bottom: 0;">Turn the international traffic already crossing your airspace into sustainable revenue for the State — no upfront investment, results within weeks.</p>
+    </div>
+  </a>
+  <a href="TecnologiaAeroportuaria.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152156_008909f6-f070-4acb-a155-586b26403644.png" alt="Self-service kiosks and biometrics" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 02</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Airport Technology</h3>
+      <p class="card-body" style="margin-bottom: 0;">Flight information systems, common-use passenger processing, self-service, biometrics and intelligent resource management for faster terminals.</p>
+    </div>
+  </a>
+  <a href="SistemasEquipaje.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_346aaddd-0ec9-4c20-8ded-f04ca8ddcdef.png" alt="Automated baggage sortation system" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 03</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Baggage Handling Systems</h3>
+      <p class="card-body" style="margin-bottom: 0;">Design, integration and maintenance of automated baggage handling systems, from check-in to aircraft loading.</p>
+    </div>
+  </a>
+  <a href="ServiciosEnTierra.dc.html" class="card blueprint" style="padding: 0; text-decoration: none; color: inherit; display: block;" style-hover="background: var(--color-accent-100);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone" style="height: 220px;"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152222_ba760eb2-a990-481e-a267-67ca605e96d6.png" alt="Ramp crew receiving aircraft" style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="padding: 28px 32px 32px;">
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Solution 04</div>
+      <h3 class="card-title" style="color: var(--color-accent-800);">Ground Handling</h3>
+      <p class="card-body" style="margin-bottom: 0;">Ramp operations, passenger services, cargo and specialized services under international standards.</p>
+    </div>
+  </a>
+</section>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

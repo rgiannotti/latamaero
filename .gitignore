@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+
+# Contiene la contrasena SMTP: nunca se versiona
+las-config.php

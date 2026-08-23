@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Sistemas de Manejo de Equipaje | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Sistemas de Equipaje">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_346aaddd-0ec9-4c20-8ded-f04ca8ddcdef.png" alt="Sistema automatizado de clasificación de maletas" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solución 03 · Sistemas de Equipaje</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">Cada maleta en el avión correcto, en el momento correcto.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">El equipaje es una de las operaciones más críticas — y más visibles — de un aeropuerto. LAS diseña, integra, instala y mantiene sistemas automatizados de manejo de equipaje de alta velocidad que cubren todo el ciclo: desde el mostrador de check-in hasta la carga en la aeronave, y desde la descarga hasta la banda de reclamo.</p>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solution 03 · Baggage Handling Systems</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">Every bag on the right aircraft, at the right time.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">Baggage is one of an airport's most critical — and most visible — operations. LAS designs, integrates, installs and maintains high-speed automated baggage handling systems covering the full cycle: from the check-in counter to aircraft loading, and from unloading to the claim carousel.</p>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Alcance de la solución</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Sistema completo</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Transporte, clasificación y almacenamiento automatizados del equipaje de salida y transferencia, con integración de los sistemas de inspección de seguridad.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Velocidad</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Sistemas de alta velocidad que minimizan los tiempos de transferencia, aceleran el flujo de pasajeros y acortan los tiempos de conexión.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Trazabilidad e inteligencia</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Trazabilidad del equipaje en tiempo real para operadores y pasajeros, con detección temprana de equipaje problemático (orientación incorrecta, bolsos múltiples, bandejas mal utilizadas).</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Escalabilidad</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Desde los aeropuertos más grandes y complejos hasta terminales medianas que requieren una solución de calidad y costo eficiente.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Ciclo de vida completo</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Soporte experto en sitio y asistencia permanente durante toda la vida útil del sistema, con foco en optimización de procesos, escalabilidad y sostenibilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Beneficios</h2>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Menos equipaje mal manejado y menores costos por compensaciones.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Conexiones más rápidas y mayor puntualidad de salidas.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Pasajeros que reciben su equipaje antes y disponen de más tiempo en las zonas comerciales.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Operación más segura, eficiente y sostenible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 90px; text-align: center;">
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Conversemos sobre el sistema de equipaje que su terminal necesita</a>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Scope of the solution</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Complete system</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Automated transport, sortation and storage of departure and transfer baggage, with integrated security screening systems.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Speed</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">High-speed systems that minimize transfer times, speed up passenger flow and shorten connection times.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Tracking &amp; intelligence</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Real-time baggage tracking for operators and passengers, with early detection of problem bags (wrong orientation, multiple bags, tray misuse).</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Scalability</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">From the world's largest and most complex airports to mid-size terminals requiring a cost-effective, quality solution.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Full lifecycle</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Expert on-site support and around-the-clock assistance throughout the system's lifespan, focused on process optimization, scalability and sustainability.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Benefits</h2>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Less mishandled baggage and lower compensation costs.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Faster connections and better on-time performance.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Passengers get their bags sooner and spend more time in retail areas.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">A safer, more efficient and more sustainable operation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 90px; text-align: center;">
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Let's talk about the baggage system your terminal needs</a>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

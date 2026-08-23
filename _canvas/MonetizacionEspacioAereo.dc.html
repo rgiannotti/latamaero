@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Monetización del Espacio Aéreo | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Monetización del Espacio Aéreo">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_cfee9d4d-dbb9-4172-b016-ffd86c23b145.png" alt="Sala de vigilancia con radar de tráfico aéreo" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solución 01 · Monetización del Espacio Aéreo</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0;">Su espacio aéreo genera valor todos los días. Nosotros lo convertimos en ingresos.</h1>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solution 01 · Airspace Monetization</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0;">Your airspace creates value every single day. We turn it into revenue.</h1>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">El problema</h6>
+      <p style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">Cada día, miles de vuelos civiles internacionales atraviesan el espacio aéreo soberano de los países de la región y sus Regiones de Información de Vuelo (FIR). Ese tránsito otorga al Estado el derecho legítimo a cobrar tarifas de sobrevuelo; sin embargo, buena parte de esos ingresos se pierde por falta de sistemas modernos de vigilancia, identificación y facturación. El resultado es un activo económico sustancial que permanece subutilizado.</p>
+    </div>
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">Nuestra solución</h6>
+      <p style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">LAS implementa una infraestructura digital integral y un programa completo de recaudación de tarifas de sobrevuelo que moderniza el seguimiento del espacio aéreo y maximiza la captación de los ingresos que corresponden a la República por el tránsito de vuelos civiles internacionales. El programa no requiere inversión inicial del Estado, opera bajo estándares de seguridad de nivel bancario y cumple plenamente la normativa de la OACI y la IATA.</p>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 80px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Cómo funciona</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Receptores terrestres</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Instalamos equipos propios que captan las transmisiones activas de las aeronaves civiles — ADS-B, ACARS, Modo-S y Modo-C — para geolocalizarlas con precisión.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Multilateración (MLAT)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Para aeronaves antiguas sin transpondedor ADS-B, una red de tres o más receptores triangula su posición exacta.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Integración integral de datos</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Los datos de los receptores se complementan con múltiples fuentes de información de terceros, incluidos sistemas satelitales, planes de vuelo públicos y proveedores globales de seguimiento.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Precisión impulsada por IA</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">La inteligencia artificial contrasta todas las fuentes para identificar con exactitud cada aeronave civil que atraviesa el espacio aéreo, elevando la tasa de recaudación por encima del 99 %.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Facturación y cobro automatizados</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Las facturas se generan automáticamente conforme a las tarifas oficiales publicadas y se les da seguimiento hasta su cobro efectivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Seguridad y soberanía</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 48px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Estándares de seguridad PCI de Nivel 1 — los mismos que emplean los sistemas globales de pago y la banca central.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Comunicaciones íntegramente cifradas y sistemas críticos auditados y sometidos a pruebas de penetración por firmas externas.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Uso exclusivamente civil: no se recopilan datos militares.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Control soberano garantizado: la autoridad aeronáutica conserva la facultad de desactivar el sistema por razones de seguridad nacional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 40px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Beneficios para el Estado</h2>
+    <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px;">
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Cero inversión inicial</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Sin costos de instalación ni inversiones previas: solución integral llave en mano.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Resultados rápidos</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Una vez formalizado el acuerdo, la implementación inicial se logra en semanas y el flujo de ingresos comienza de inmediato.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Impacto económico</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Ingresos significativos y confiables que pueden reinvertirse en la modernización de la aviación nacional, generando empleo e impulsando el comercio.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Desarrollo de talento</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Capacitamos a la fuerza laboral local para gestionar y operar un espacio aéreo moderno.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Beneficio para las aerolíneas</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Los operadores ganan certidumbre, protegen sus márgenes y planifican rutas con eficiencia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 90px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Fases de implementación</h2>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">Acuerdo</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">La autoridad de aviación civil formaliza el programa de recaudación.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Comunicación</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Se notifica a los organismos internacionales y a las aerolíneas conforme a la normativa vigente.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Fase inicial</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Comienza el seguimiento de aeronaves y la facturación, mientras se instalan los receptores adicionales.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Operación plena</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Seguimiento y facturación en tiempo real con distribución periódica de los ingresos al Estado.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 64px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Solicite una evaluación del potencial de su espacio aéreo</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">The problem</h6>
+      <p style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">Every day, thousands of international civil flights cross the sovereign airspace of the region's countries and their Flight Information Regions (FIR). That traffic entitles the State to collect overflight fees; yet a significant share of that revenue is lost due to the absence of modern surveillance, identification and billing systems. The result is a substantial economic asset that remains underutilized.</p>
+    </div>
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">Our solution</h6>
+      <p style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800); margin: 0;">LAS deploys a comprehensive digital infrastructure and a complete overflight fee collection program that modernizes airspace monitoring and maximizes the capture of the revenue legitimately owed to the State for international civil traffic. The program requires no upfront investment from the government, operates under bank-grade security standards and fully complies with ICAO and IATA regulations.</p>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 80px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">How it works</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Ground receivers</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">We install proprietary equipment that captures active transmissions from civil aircraft — ADS-B, ACARS, Mode-S and Mode-C — to geolocate them precisely.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Multilateration (MLAT)</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">For older aircraft without modern ADS-B transponders, a network of three or more receivers triangulates their exact position.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Comprehensive data integration</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Receiver data is complemented with multiple third-party sources, including satellite systems, public flight plans and global tracking providers.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">AI-driven accuracy</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Artificial intelligence cross-checks every source to accurately identify each civil aircraft crossing the airspace, pushing collection rates above 99%.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Automated billing &amp; collection</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Invoices are generated automatically according to officially published tariffs and tracked through to effective collection.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Security and sovereignty</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 48px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">PCI Level 1 security standards — the same used by global card payment systems and central banking.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Fully encrypted communications; critical systems audited and penetration-tested by external security firms.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Civil use only: no military data is collected.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Guaranteed sovereign control: the aviation authority retains the power to deactivate the system for national security reasons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 40px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Benefits for the State</h2>
+    <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px;">
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Zero capital expenditure</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">No installation costs or upfront investment: a complete turnkey solution.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Fast results</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Once the agreement is formalized, initial deployment is achieved within weeks and revenue flow begins immediately.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Economic impact</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Significant, reliable revenue that can be reinvested in modernizing national aviation, creating jobs and boosting trade.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Talent development</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">We train the local workforce to manage and operate a modern airspace.</p>
+      </div>
+      <div style="border-top: 2px solid var(--color-accent-2); padding-top: 16px;">
+        <h5 style="color: var(--color-accent-800);">Airline benefit</h5>
+        <p style="font-size: 13.5px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Operators gain certainty, protect their margins and plan routes efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 90px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Implementation phases</h2>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">Agreement</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">The civil aviation authority formalizes the collection program.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Communication</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">International bodies and airlines are notified in accordance with applicable regulations.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Initial phase</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Aircraft tracking and billing begin while additional receivers are installed.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Full operation</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Real-time tracking and billing with periodic distribution of revenue to the State.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 64px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Request an assessment of your airspace's revenue potential</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

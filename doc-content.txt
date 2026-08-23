@@ -1,0 +1,371 @@
+LATAM AERO SERVICES
+Contenido del Sitio Web  ·  Website Content
+Documento maestro de contenidos en español e inglés para el desarrollo del sitio web corporativo
+Agosto 2026 · Versión 1.0
+0. Arquitectura del sitio y lineamientos
+Mapa del sitio propuesto
+Inicio / Home — Página principal con propuesta de valor, resumen de las cuatro líneas de servicio y llamados a la acción.
+Quiénes Somos / About Us — Historia, misión, visión, valores y modelo de negocio integral.
+Soluciones / Solutions — Página general con las cuatro líneas y una página interna por cada una: Monetización del Espacio Aéreo, Tecnología Aeroportuaria, Sistemas de Equipaje y Servicios en Tierra.
+Por Qué Elegirnos / Why Us — Diferenciadores y modelo de trabajo llave en mano.
+Contacto / Contact — Formulario, datos de contacto y oficinas.
+Tono y estilo
+Institucional, técnico y confiable, dirigido a autoridades de aviación civil, operadores aeroportuarios y aerolíneas. Se evita el lenguaje comercial agresivo; se privilegian datos verificables, cumplimiento normativo (OACI / IATA) y el concepto de socio estratégico de largo plazo. Todas las capacidades se presentan como soluciones de LAS, sin mencionar marcas de terceros.
+Nota importante de contenido
+Este documento excluye deliberadamente información confidencial de las propuestas comerciales (porcentajes de distribución de ingresos, estructuras bancarias, destinatarios y plazos contractuales específicos). Esos términos deben tratarse únicamente en propuestas privadas, nunca en el sitio público.
+1. Página de Inicio (Español)
+Imagen referencial 1: Hero de portada — avión comercial sobre nubes al atardecer (16:9, con espacio para texto).
+Hero — titular principal
+El cielo de América Latina, gestionado con tecnología de clase mundial.
+Hero — subtítulo
+Somos el socio integral de gobiernos, autoridades aeronáuticas, aeropuertos y aerolíneas: modernizamos el espacio aéreo, digitalizamos las terminales y optimizamos cada etapa de la operación, desde el sobrevuelo hasta la banda de equipaje.
+Botones (CTA)
+“Conozca nuestras soluciones”  ·  “Agende una reunión”
+Bloque de introducción
+Latam Aero Services (LAS) es una empresa especializada en soluciones aeronáuticas integrales para América Latina. Combinamos consultoría estratégica, tecnología de última generación y gestión de proyectos llave en mano para que cada país y cada aeropuerto obtengan el máximo valor de su infraestructura aérea, con pleno cumplimiento de la normativa internacional de la OACI y la IATA.
+Tarjetas de servicios (resumen)
+Monetización del Espacio Aéreo — Convierta el tránsito aéreo internacional que ya cruza su espacio aéreo en ingresos sostenibles para el Estado, sin inversión inicial y con resultados en semanas.
+Tecnología Aeroportuaria — Sistemas de información de vuelos, procesamiento común de pasajeros, autoservicio, biometría y gestión inteligente de recursos para terminales más ágiles.
+Sistemas de Equipaje — Diseño, integración y mantenimiento de sistemas automatizados de manejo de equipaje, del check-in a la bodega del avión.
+Servicios en Tierra — Operaciones de rampa, atención al pasajero, carga y servicios especializados bajo estándares internacionales.
+Franja de cifras / diferenciadores
+Cobertura de 360° del espacio aéreo mediante receptores terrestres, multilateración y fuentes de datos satelitales.
+Más del 99 % de precisión en la identificación y facturación de tarifas de sobrevuelo, impulsada por inteligencia artificial.
+Cero inversión inicial para el Estado en nuestros programas de monetización.
+Cumplimiento total con las normas de la OACI y la IATA y con las tarifas oficialmente publicadas.
+Cierre / CTA final
+Su espacio aéreo y sus aeropuertos son activos estratégicos. Nosotros los convertimos en resultados. Hablemos.
+1B. Home Page (English)
+Hero — main headline
+Latin America&apos;s skies, managed with world-class technology.
+Hero — subheadline
+We are the end-to-end partner for governments, civil aviation authorities, airports and airlines: we modernize airspace, digitalize terminals and optimize every stage of the operation — from overflight to the baggage carousel.
+Buttons (CTA)
+“Explore our solutions”  ·  “Book a meeting”
+Introduction block
+Latam Aero Services (LAS) specializes in comprehensive aviation solutions for Latin America. We combine strategic consulting, state-of-the-art technology and turnkey project delivery so that every country and every airport extracts maximum value from its air infrastructure, in full compliance with ICAO and IATA international standards.
+Service cards (summary)
+Airspace Monetization — Turn the international traffic already crossing your airspace into sustainable revenue for the State — no upfront investment, results within weeks.
+Airport Technology — Flight information systems, common-use passenger processing, self-service, biometrics and intelligent resource management for faster terminals.
+Baggage Handling Systems — Design, integration and maintenance of automated baggage handling systems, from check-in to aircraft loading.
+Ground Handling — Ramp operations, passenger services, cargo and specialized services under international standards.
+Metrics / differentiators strip
+360° airspace visibility through ground receivers, multilateration and satellite data sources.
+Over 99% accuracy in overflight fee identification and billing, powered by artificial intelligence.
+Zero upfront investment for the State in our monetization programs.
+Full compliance with ICAO and IATA standards and with officially published tariffs.
+Closing / final CTA
+Your airspace and your airports are strategic assets. We turn them into results. Let&apos;s talk.
+2. Quiénes Somos (Español)
+Imagen referencial 2: Quiénes Somos — equipo directivo en centro de operaciones aeroportuario.
+Titular
+Un socio integral para la aviación latinoamericana.
+Nuestra empresa
+Latam Aero Services (LAS) nace con un propósito claro: acercar a América Latina la tecnología, la experiencia y los estándares operativos que hoy definen a la aviación mundial. Trabajamos junto a gobiernos, autoridades de aviación civil, operadores aeroportuarios y aerolíneas para diseñar, implementar y operar soluciones que modernizan el sector aeronáutico de la región.
+Nuestro modelo es integral: asesoramos en la definición estratégica, integramos tecnología de clase mundial, gestionamos los proyectos llave en mano y acompañamos la operación con soporte continuo y transferencia de conocimiento. No nos limitamos a implementar sistemas; capacitamos a los equipos locales para que gestionen con éxito una infraestructura aeronáutica moderna.
+Misión
+Maximizar el valor de la infraestructura aeronáutica de América Latina mediante soluciones tecnológicas, financieras y operativas de clase mundial, generando ingresos sostenibles para los Estados y experiencias superiores para pasajeros y operadores.
+Visión
+Ser el referente latinoamericano en modernización aeronáutica: la empresa a la que gobiernos, aeropuertos y aerolíneas recurren cuando quieren transformar su operación con confianza, transparencia y resultados medibles.
+Nuestros valores
+Seguridad — Operamos bajo estándares de seguridad de nivel bancario, con sistemas auditados y sometidos a pruebas de penetración por firmas externas.
+Soberanía — Respetamos el control soberano de cada Estado sobre sus sistemas y sus datos; trabajamos exclusivamente con tráfico civil.
+Cumplimiento — Cumplimiento estricto de la normativa de la OACI, la IATA y de cada jurisdicción donde operamos.
+Transparencia — Modelos de negocio claros, con métricas verificables y reportes transparentes.
+Compromiso regional — Capacitamos y desarrollamos el talento local en cada proyecto.
+Nuestro modelo de trabajo
+1. Diagnóstico y consultoría — Evaluamos el potencial del activo aeronáutico y definimos la hoja de ruta junto al cliente.
+2. Diseño e integración — Seleccionamos e integramos la mejor tecnología disponible a nivel mundial para cada necesidad.
+3. Implementación — Ejecutamos proyectos llave en mano, con cronogramas concretos y puesta en marcha en semanas, no años.
+4. Operación y acompañamiento — Soporte continuo, mantenimiento, monitoreo y formación de la fuerza laboral local.
+2B. About Us (English)
+Headline
+A comprehensive partner for Latin American aviation.
+Our company
+Latam Aero Services (LAS) was created with a clear purpose: to bring Latin America the technology, expertise and operating standards that define world aviation today. We work alongside governments, civil aviation authorities, airport operators and airlines to design, implement and operate solutions that modernize the region&apos;s aviation sector.
+Our model is end-to-end: we advise on strategy, integrate world-class technology, deliver projects on a turnkey basis and support operations with continuous service and knowledge transfer. We don&apos;t just deploy systems; we train local teams to successfully run a modern aviation infrastructure.
+Mission
+To maximize the value of Latin America&apos;s aviation infrastructure through world-class technological, financial and operational solutions, generating sustainable revenue for States and superior experiences for passengers and operators.
+Vision
+To be Latin America&apos;s benchmark in aviation modernization: the company that governments, airports and airlines turn to when they want to transform their operations with confidence, transparency and measurable results.
+Our values
+Security — We operate under bank-grade security standards, with systems audited and penetration-tested by external firms.
+Sovereignty — We respect each State&apos;s sovereign control over its systems and data; we work exclusively with civil traffic.
+Compliance — Strict compliance with ICAO, IATA and local regulations in every jurisdiction where we operate.
+Transparency — Clear business models, verifiable metrics and transparent reporting.
+Regional commitment — We train and develop local talent on every project.
+How we work
+1. Assessment &amp; consulting — We assess the potential of the aviation asset and define the roadmap together with the client.
+2. Design &amp; integration — We select and integrate the best technology available worldwide for each need.
+3. Implementation — We deliver turnkey projects with concrete timelines — up and running in weeks, not years.
+4. Operation &amp; support — Continuous support, maintenance, monitoring and local workforce training.
+3. Solución: Monetización del Espacio Aéreo (Español)
+Imagen referencial 3: Monetización — sala de vigilancia con radar de tráfico aéreo sobre Sudamérica.
+Titular
+Su espacio aéreo genera valor todos los días. Nosotros lo convertimos en ingresos.
+El problema
+Cada día, miles de vuelos civiles internacionales atraviesan el espacio aéreo soberano de los países de la región y sus Regiones de Información de Vuelo (FIR). Ese tránsito otorga al Estado el derecho legítimo a cobrar tarifas de sobrevuelo; sin embargo, buena parte de esos ingresos se pierde por falta de sistemas modernos de vigilancia, identificación y facturación. El resultado es un activo económico sustancial que permanece subutilizado.
+Nuestra solución
+LAS implementa una infraestructura digital integral y un programa completo de recaudación de tarifas de sobrevuelo que moderniza el seguimiento del espacio aéreo y maximiza la captación de los ingresos que corresponden a la República por el tránsito de vuelos civiles internacionales. El programa no requiere inversión inicial del Estado, opera bajo estándares de seguridad de nivel bancario y cumple plenamente la normativa de la OACI y la IATA.
+Cómo funciona
+Receptores terrestres — Instalamos equipos propios que captan las transmisiones activas de las aeronaves civiles — ADS-B, ACARS, Modo-S y Modo-C — para geolocalizarlas con precisión.
+Multilateración (MLAT) — Para aeronaves antiguas sin transpondedor ADS-B, una red de tres o más receptores triangula su posición exacta.
+Integración integral de datos — Los datos de los receptores se complementan con múltiples fuentes de información de terceros, incluidos sistemas satelitales, planes de vuelo públicos y proveedores globales de seguimiento.
+Precisión impulsada por IA — La inteligencia artificial contrasta todas las fuentes para identificar con exactitud cada aeronave civil que atraviesa el espacio aéreo, elevando la tasa de recaudación por encima del 99 %.
+Facturación y cobro automatizados — Las facturas se generan automáticamente conforme a las tarifas oficiales publicadas y se les da seguimiento hasta su cobro efectivo.
+Seguridad y soberanía
+Estándares de seguridad PCI de Nivel 1 — los mismos que emplean los sistemas globales de pago y la banca central.
+Comunicaciones íntegramente cifradas y sistemas críticos auditados y sometidos a pruebas de penetración por firmas externas.
+Uso exclusivamente civil: no se recopilan datos militares.
+Control soberano garantizado: la autoridad aeronáutica conserva la facultad de desactivar el sistema por razones de seguridad nacional.
+Beneficios para el Estado
+Cero inversión inicial — Sin costos de instalación ni inversiones previas: solución integral llave en mano.
+Resultados rápidos — Una vez formalizado el acuerdo, la implementación inicial se logra en semanas y el flujo de ingresos comienza de inmediato.
+Impacto económico — Ingresos significativos y confiables que pueden reinvertirse en la modernización de la aviación nacional, generando empleo e impulsando el comercio.
+Desarrollo de talento — Capacitamos a la fuerza laboral local para gestionar y operar un espacio aéreo moderno.
+Beneficio para las aerolíneas — Los operadores ganan certidumbre, protegen sus márgenes y planifican rutas con eficiencia.
+Fases de implementación (versión pública)
+1. Acuerdo — La autoridad de aviación civil formaliza el programa de recaudación.
+2. Comunicación — Se notifica a los organismos internacionales y a las aerolíneas conforme a la normativa vigente.
+3. Fase inicial — Comienza el seguimiento de aeronaves y la facturación, mientras se instalan los receptores adicionales.
+4. Operación plena — Seguimiento y facturación en tiempo real con distribución periódica de los ingresos al Estado.
+CTA
+“Solicite una evaluación del potencial de su espacio aéreo”
+3B. Solution: Airspace Monetization (English)
+Headline
+Your airspace creates value every single day. We turn it into revenue.
+The problem
+Every day, thousands of international civil flights cross the sovereign airspace of the region&apos;s countries and their Flight Information Regions (FIR). That traffic entitles the State to collect overflight fees; yet a significant share of that revenue is lost due to the absence of modern surveillance, identification and billing systems. The result is a substantial economic asset that remains underutilized.
+Our solution
+LAS deploys a comprehensive digital infrastructure and a complete overflight fee collection program that modernizes airspace monitoring and maximizes the capture of the revenue legitimately owed to the State for international civil traffic. The program requires no upfront investment from the government, operates under bank-grade security standards and fully complies with ICAO and IATA regulations.
+How it works
+Ground receivers — We install proprietary equipment that captures active transmissions from civil aircraft — ADS-B, ACARS, Mode-S and Mode-C — to geolocate them precisely.
+Multilateration (MLAT) — For older aircraft without modern ADS-B transponders, a network of three or more receivers triangulates their exact position.
+Comprehensive data integration — Receiver data is complemented with multiple third-party sources, including satellite systems, public flight plans and global tracking providers.
+AI-driven accuracy — Artificial intelligence cross-checks every source to accurately identify each civil aircraft crossing the airspace, pushing collection rates above 99%.
+Automated billing &amp; collection — Invoices are generated automatically according to officially published tariffs and tracked through to effective collection.
+Security and sovereignty
+PCI Level 1 security standards — the same used by global card payment systems and central banking.
+Fully encrypted communications; critical systems audited and penetration-tested by external security firms.
+Civil use only: no military data is collected.
+Guaranteed sovereign control: the aviation authority retains the power to deactivate the system for national security reasons.
+Benefits for the State
+Zero capital expenditure — No installation costs or upfront investment: a complete turnkey solution.
+Fast results — Once the agreement is formalized, initial deployment is achieved within weeks and revenue flow begins immediately.
+Economic impact — Significant, reliable revenue that can be reinvested in modernizing national aviation, creating jobs and boosting trade.
+Talent development — We train the local workforce to manage and operate a modern airspace.
+Airline benefit — Operators gain certainty, protect their margins and plan routes efficiently.
+Implementation phases (public version)
+1. Agreement — The civil aviation authority formalizes the collection program.
+2. Communication — International bodies and airlines are notified in accordance with applicable regulations.
+3. Initial phase — Aircraft tracking and billing begin while additional receivers are installed.
+4. Full operation — Real-time tracking and billing with periodic distribution of revenue to the State.
+CTA
+“Request an assessment of your airspace&apos;s revenue potential”
+4. Solución: Tecnología Aeroportuaria (Español)
+Imagen referencial 4: Tecnología aeroportuaria — kioscos self-service y puertas biométricas.
+Titular
+Terminales inteligentes: más pasajeros, menos filas, mejores decisiones.
+Introducción
+Con un tráfico de pasajeros que se duplicará en las próximas dos décadas, los aeropuertos de la región enfrentan una presión creciente sobre su infraestructura. Construir nuevas terminales cuesta miles de millones; la alternativa inteligente es la tecnología. LAS digitaliza la operación aeroportuaria de punta a punta, aumentando la capacidad sin ampliar los edificios y mejorando la experiencia de cada pasajero.
+Sistema de información aeroportuaria (AIMS / AODB)
+El corazón operativo del aeropuerto: una base de datos central que gestiona los vuelos estacionales, diarios y en tiempo real, junto con los recursos físicos asignados (mostradores de check-in, puertas, puestos de estacionamiento, bandas de equipaje). Se actualiza automáticamente con datos de aerolíneas, agentes de handling y sistemas externos, y alimenta a los demás sistemas del aeropuerto: pantallas de información, manejo de equipaje y facturación.
+Imagen referencial 8: FIDS — pantallas de información de vuelos en terminal.
+Pantallas de información de vuelos (FIDS)
+Sistemas de visualización que distribuyen información clara y en tiempo real en toda la terminal: salidas, llegadas, check-in, embarque y retiro de equipaje. Administración simplificada desde cualquier estación de trabajo, plantillas personalizables con la marca del aeropuerto y capacidad de generar ingresos adicionales mediante publicidad dirigida. Diseño de alta disponibilidad con más de 99,9 % de tiempo en servicio.
+Procesamiento común de pasajeros (CUPPS)
+Plataforma conforme a los estándares de la IATA que permite a todas las aerolíneas compartir mostradores de check-in, puertas de embarque y periféricos (impresoras de pases de abordar y etiquetas de equipaje, lectores biométricos y de documentos). Reduce los costos de operación, optimiza el uso de la terminal y permite integrar nuevas aerolíneas con rapidez.
+Autoservicio: kioscos de check-in y bag drop
+Kioscos de uso común que permiten al pasajero hacer check-in e imprimir su pase de abordar en menos de un minuto, pesar y etiquetar su equipaje, y pagar servicios adicionales. Una misma infraestructura compartida entre aerolíneas que multiplica la capacidad de la terminal sin ampliar su superficie y libera a los agentes para tareas de mayor valor.
+Biometría: viaje sin documentos
+Identidad biométrica que vincula de forma segura el pasaporte, el pase de abordar y el rostro del pasajero. El pasajero se registra una sola vez — en un kiosco, un mostrador o desde su casa con una selfie — y luego avanza por el aeropuerto con un simple escaneo facial: entrega de equipaje, seguridad, salas VIP y embarque. Tiempo promedio de reconocimiento inferior a un segundo; filas reducidas o eliminadas y embarques más puntuales.
+Control y trazabilidad de pasajeros
+Suite de software para el control de acceso, la localización y el seguimiento de los flujos de pasajeros en la terminal, en cumplimiento de la normativa de protección de datos. Valida pases de abordar en puertas automáticas, escáneres fijos o móviles; impide accesos no autorizados a zonas restringidas; y entrega estadísticas operativas para optimizar los puntos de control de seguridad.
+Gestión inteligente de recursos fijos
+Optimización de la asignación de puestos de estacionamiento, puertas, mostradores y bandas mediante indicadores de desempeño ponderados: maximizar aeronaves en posiciones de contacto, minimizar remolques, ajustar la capacidad de las salas al volumen de pasajeros. Planificación hasta 365 días por adelantado con datos en tiempo real, y resolución de conflictos con una visión completa tipo Gantt de toda la operación.
+CTA
+“Solicite un diagnóstico tecnológico de su terminal”
+4B. Solution: Airport Technology (English)
+Headline
+Smart terminals: more passengers, shorter queues, better decisions.
+Introduction
+With passenger traffic expected to double over the next two decades, the region&apos;s airports face growing pressure on their infrastructure. New terminals cost billions; the smart alternative is technology. LAS digitalizes airport operations end to end, increasing capacity without expanding buildings and improving every passenger&apos;s experience.
+Airport Information Management System (AIMS / AODB)
+The airport&apos;s operational heart: a central database managing seasonal, daily and real-time flights together with the physical resources assigned to them (check-in counters, gates, stands, baggage belts). It updates automatically with data from airlines, handling agents and external systems, and feeds every other airport system: information displays, baggage handling and billing.
+Flight Information Display System (FIDS)
+Display systems that distribute clear, real-time information throughout the terminal: departures, arrivals, check-in, boarding and baggage claim. Simple administration from any workstation, customizable templates carrying the airport&apos;s brand, and additional revenue potential through targeted advertising. High-availability design with over 99.9% uptime.
+Common Use Passenger Processing (CUPPS)
+An IATA-standard platform that lets all airlines share check-in desks, boarding gates and peripherals (boarding pass and bag tag printers, biometric and document readers). It lowers operating costs, optimizes terminal usage and enables rapid onboarding of new airlines.
+Self-service: check-in and bag drop kiosks
+Common-use kiosks that let passengers check in and print a boarding pass in under a minute, weigh and tag their own bags, and pay for ancillary services. A single shared infrastructure that multiplies terminal capacity without expanding floor space and frees agents for higher-value tasks.
+Biometrics: document-free travel
+A biometric identity that securely links the passenger&apos;s passport, boarding pass and face. Passengers enroll once — at a kiosk, a counter or from home with a selfie — and then move through the airport with a simple face scan: bag drop, security, lounges and boarding. Average recognition time under one second; queues reduced or eliminated and more punctual departures.
+Passenger control and tracking
+A software suite for access control, location and passenger-flow tracking across the terminal, in compliance with data protection regulations. It validates boarding passes at automatic gates and fixed or handheld scanners, prevents unauthorized access to restricted areas, and delivers operational statistics to optimize security checkpoints.
+Intelligent fixed resource management
+Optimized allocation of stands, gates, counters and belts driven by weighted performance indicators: maximize aircraft at contact stands, minimize towing, match lounge capacity to passenger volumes. Planning up to 365 days in advance with real-time data, and conflict resolution with a complete Gantt-style view of the whole operation.
+CTA
+“Request a technology assessment of your terminal”
+5. Solución: Sistemas de Manejo de Equipaje (Español)
+Imagen referencial 5: Equipaje — sistema automatizado de clasificación de maletas.
+Titular
+Cada maleta en el avión correcto, en el momento correcto.
+Introducción
+El equipaje es una de las operaciones más críticas — y más visibles — de un aeropuerto. LAS diseña, integra, instala y mantiene sistemas automatizados de manejo de equipaje de alta velocidad que cubren todo el ciclo: desde el mostrador de check-in hasta la carga en la aeronave, y desde la descarga hasta la banda de reclamo.
+Alcance de la solución
+Sistema completo — Transporte, clasificación y almacenamiento automatizados del equipaje de salida y transferencia, con integración de los sistemas de inspección de seguridad.
+Velocidad — Sistemas de alta velocidad que minimizan los tiempos de transferencia, aceleran el flujo de pasajeros y acortan los tiempos de conexión.
+Trazabilidad e inteligencia — Trazabilidad del equipaje en tiempo real para operadores y pasajeros, con detección temprana de equipaje problemático (orientación incorrecta, bolsos múltiples, bandejas mal utilizadas).
+Escalabilidad — Desde los aeropuertos más grandes y complejos hasta terminales medianas que requieren una solución de calidad y costo eficiente.
+Ciclo de vida completo — Soporte experto en sitio y asistencia permanente durante toda la vida útil del sistema, con foco en optimización de procesos, escalabilidad y sostenibilidad.
+Beneficios
+Menos equipaje mal manejado y menores costos por compensaciones.
+Conexiones más rápidas y mayor puntualidad de salidas.
+Pasajeros que reciben su equipaje antes y disponen de más tiempo en las zonas comerciales.
+Operación más segura, eficiente y sostenible.
+CTA
+“Conversemos sobre el sistema de equipaje que su terminal necesita”
+5B. Solution: Baggage Handling Systems (English)
+Headline
+Every bag on the right aircraft, at the right time.
+Introduction
+Baggage is one of an airport&apos;s most critical — and most visible — operations. LAS designs, integrates, installs and maintains high-speed automated baggage handling systems covering the full cycle: from the check-in counter to aircraft loading, and from unloading to the claim carousel.
+Scope of the solution
+Complete system — Automated transport, sortation and storage of departure and transfer baggage, with integrated security screening systems.
+Speed — High-speed systems that minimize transfer times, speed up passenger flow and shorten connection times.
+Tracking &amp; intelligence — Real-time baggage tracking for operators and passengers, with early detection of problem bags (wrong orientation, multiple bags, tray misuse).
+Scalability — From the world&apos;s largest and most complex airports to mid-size terminals requiring a cost-effective, quality solution.
+Full lifecycle — Expert on-site support and around-the-clock assistance throughout the system&apos;s lifespan, focused on process optimization, scalability and sustainability.
+Benefits
+Less mishandled baggage and lower compensation costs.
+Faster connections and better on-time performance.
+Passengers get their bags sooner and spend more time in retail areas.
+A safer, more efficient and more sustainable operation.
+CTA
+“Let&apos;s talk about the baggage system your terminal needs”
+6. Solución: Servicios en Tierra (Español)
+Imagen referencial 6: Servicios en tierra — personal de rampa recibiendo aeronave al amanecer.
+Titular
+Del aterrizaje al despegue: operaciones en tierra con estándares internacionales.
+Introducción
+A medida que crece la demanda de la aviación mundial, aerolíneas y aeropuertos enfrentan una presión cada vez mayor por operar de forma segura y eficiente. LAS provee y coordina servicios en tierra de misión crítica con calidad predecible, medidas de seguridad robustas y altos estándares en todas las operaciones, alineados con las mejores prácticas internacionales del sector, incluido el manual de operaciones en tierra de la IATA (IGOM).
+Nuestros servicios
+Servicios al pasajero — Check-in y puertas de embarque, conexiones y contingencias, atención a pasajeros con movilidad reducida, servicios de seguridad.
+Operaciones de rampa — Movimiento de aeronaves, coordinación de turnaround y supervisión de aerolíneas, carga y descarga, limpieza de aeronaves, control de carga y peso y balance.
+Servicios de equipaje — Manejo de equipaje en plataforma, equipaje rezagado y objetos perdidos.
+Carga aérea — Manejo de carga general y especial, productos perecederos con control de temperatura, servicios express y de comercio electrónico.
+Combustible — Servicios de abastecimiento en plataforma y gestión asociada.
+Por qué con LAS
+Personal capacitado bajo estándares internacionales y supervisión permanente de calidad.
+Desempeño confiable para servicios de misión crítica, protegiendo la reputación de cada aerolínea que atendemos.
+Soluciones a la medida de cada cliente y cada estación.
+CTA
+“Solicite una propuesta de servicios para su operación”
+6B. Solution: Ground Handling (English)
+Headline
+From landing to take-off: ground operations to international standards.
+Introduction
+As global aviation demand grows, airlines and airports face increasing pressure to operate safely and efficiently. LAS provides and coordinates mission-critical ground services with predictable quality, robust safety measures and high standards across all operations, aligned with the industry&apos;s best international practices, including IATA&apos;s Ground Operations Manual (IGOM).
+Our services
+Passenger services — Check-in and gate services, transfers and irregularity handling, passengers with reduced mobility, security services.
+Ramp operations — Aircraft movement, turnaround coordination and airline supervision, loading and unloading, aircraft cleaning, load control and weight &amp; balance.
+Baggage services — Ramp-side baggage handling, delayed baggage and lost &amp; found.
+Air cargo — General and special cargo, temperature-controlled perishables, express and e-commerce services.
+Fueling — Into-plane fueling services and associated management.
+Why with LAS
+Staff trained to international standards with permanent quality supervision.
+Dependable performance for mission-critical services, protecting the reputation of every airline we serve.
+Solutions tailored to each customer and each station.
+CTA
+“Request a service proposal for your operation”
+Imagen referencial 7: Por Qué Elegirnos / Contacto — torre de control y terminal al atardecer con ciudad latinoamericana.
+7. Por Qué Elegirnos / Why Us (ES + EN)
+Español
+Visión integral — Un solo socio para todo el ecosistema: espacio aéreo, terminal, equipaje y operaciones en tierra.
+Ejecución rápida — Proyectos llave en mano con puesta en marcha en semanas y cero inversión inicial en nuestros programas de monetización.
+Experiencia regional — Tecnología de clase mundial adaptada a la realidad operativa, regulatoria y económica de América Latina.
+Confianza — Seguridad de nivel bancario, cumplimiento OACI/IATA y respeto absoluto por la soberanía de cada Estado.
+Legado — Transferencia de conocimiento y capacitación de la fuerza laboral local en cada proyecto.
+English
+End-to-end vision — One partner for the whole ecosystem: airspace, terminal, baggage and ground operations.
+Fast execution — Turnkey projects live within weeks, and zero upfront investment in our monetization programs.
+Regional expertise — World-class technology adapted to Latin America&apos;s operational, regulatory and economic reality.
+Trust — Bank-grade security, ICAO/IATA compliance and absolute respect for each State&apos;s sovereignty.
+Legacy — Knowledge transfer and local workforce training on every project.
+8. Contacto / Contact (ES + EN)
+Español
+Titular: “Conversemos sobre el futuro de su operación aérea.”
+Texto: Escríbanos y un especialista de LAS lo contactará en menos de 24 horas para agendar una reunión, presencial o virtual.
+Campos del formulario: Nombre completo · Organización · Cargo · País · Correo electrónico · Teléfono · Área de interés (menú con las 4 soluciones) · Mensaje.
+Datos a completar por LAS: dirección de oficina, teléfono y correo corporativo (por ejemplo, contacto@latamaeroservices.com), LinkedIn.
+English
+Headline: “Let&apos;s talk about the future of your aviation operation.”
+Copy: Write to us and an LAS specialist will get back to you within 24 hours to schedule an in-person or virtual meeting.
+Form fields: Full name · Organization · Role · Country · Email · Phone · Area of interest (4-solution dropdown) · Message.
+9. SEO — Metadatos por página
+Inicio / Home
+Title (ES)
+Latam Aero Services | Soluciones aeronáuticas integrales para América Latina
+Meta (ES)
+Monetización del espacio aéreo, tecnología aeroportuaria, sistemas de equipaje y servicios en tierra. Soluciones llave en mano con cumplimiento OACI e IATA.
+Title (EN)
+Latam Aero Services | End-to-End Aviation Solutions for Latin America
+Meta (EN)
+Airspace monetization, airport technology, baggage handling systems and ground services. Turnkey solutions in full ICAO and IATA compliance.
+Monetización / Airspace Monetization
+Title (ES)
+Monetización del Espacio Aéreo | Tarifas de sobrevuelo sin inversión inicial
+Meta (ES)
+Recaudación de tarifas de sobrevuelo con más de 99 % de precisión: vigilancia ADS-B y MLAT, facturación con IA y seguridad de nivel bancario. Sin costo para el Estado.
+Title (EN)
+Airspace Monetization | Overflight Fees with Zero Upfront Investment
+Meta (EN)
+Overflight fee collection with 99%+ accuracy: ADS-B and MLAT surveillance, AI-powered billing and bank-grade security. No cost to the State.
+Tecnología Aeroportuaria / Airport Technology
+Title (ES)
+Tecnología Aeroportuaria | FIDS, CUPPS, biometría y autoservicio
+Meta (ES)
+Digitalice su terminal: información de vuelos, procesamiento común de pasajeros, kioscos self-service, biometría facial y gestión inteligente de recursos.
+Title (EN)
+Airport Technology | FIDS, CUPPS, Biometrics &amp; Self-Service
+Meta (EN)
+Digitalize your terminal: flight information, common-use passenger processing, self-service kiosks, facial biometrics and smart resource management.
+Equipaje / Baggage
+Title (ES)
+Sistemas de Manejo de Equipaje | Automatización del check-in al avión
+Meta (ES)
+Diseño, integración y mantenimiento de sistemas automatizados de equipaje de alta velocidad, con trazabilidad en tiempo real y soporte de ciclo de vida completo.
+Title (EN)
+Baggage Handling Systems | Automation from Check-in to Aircraft
+Meta (EN)
+Design, integration and maintenance of high-speed automated baggage systems with real-time tracking and full lifecycle support.
+Servicios en Tierra / Ground Handling
+Title (ES)
+Servicios en Tierra | Rampa, pasajeros, carga y combustible
+Meta (ES)
+Operaciones en tierra de misión crítica con estándares internacionales: servicios al pasajero, rampa, equipaje, carga aérea y abastecimiento.
+Title (EN)
+Ground Handling | Ramp, Passenger, Cargo &amp; Fueling Services
+Meta (EN)
+Mission-critical ground operations to international standards: passenger services, ramp, baggage, air cargo and fueling.
+Palabras clave sugeridas / Suggested keywords
+ES: monetización del espacio aéreo · tarifas de sobrevuelo · FIR · ADS-B · tecnología aeroportuaria · FIDS · CUPPS · biometría aeroportuaria · sistemas de manejo de equipaje · servicios en tierra · handling aeroportuario · OACI · IATA · aviación América Latina.
+EN: airspace monetization · overflight fees · FIR revenue · ADS-B surveillance · airport technology · FIDS · CUPPS · airport biometrics · baggage handling systems · ground handling · ICAO · IATA · Latin America aviation.
+10. Anexo — Imágenes referenciales (URLs directas)
+Las imágenes de este documento son referencias generadas con IA para orientar el estilo visual del sitio (fotografía corporativa, tonos azules/dorados, formato 16:9). Están vinculadas desde la web: se muestran al abrir el documento con conexión a internet. Para el desarrollo de la página, usar estas URLs directas o reemplazarlas por fotografía propia con la misma intención visual:
+Imagen 1 — Hero portada — avión sobre nubes al atardecer:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_df8c7d3f-ec5f-48e4-8fed-f4607399e028.png
+Imagen 2 — Quiénes Somos — equipo en centro de operaciones:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_6222b60e-8753-4196-bbae-311cbf8efd98.png
+Imagen 3 — Monetización del Espacio Aéreo — sala de vigilancia radar:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_cfee9d4d-dbb9-4172-b016-ffd86c23b145.png
+Imagen 4 — Tecnología Aeroportuaria — kioscos y biometría:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152156_008909f6-f070-4acb-a155-586b26403644.png
+Imagen 5 — Sistemas de Equipaje — clasificación automatizada:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_346aaddd-0ec9-4c20-8ded-f04ca8ddcdef.png
+Imagen 6 — Servicios en Tierra — operaciones de rampa:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152222_ba760eb2-a990-481e-a267-67ca605e96d6.png
+Imagen 7 — Por Qué Elegirnos / Contacto — torre de control al atardecer:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152248_368ab67e-7fca-456a-8837-0ada36b40089.png
+Imagen 8 — FIDS — pantallas de información de vuelos:
+https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_19961166-3ed6-4f50-b9cd-dfc2fc324b16.png

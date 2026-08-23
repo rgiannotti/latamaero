@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Servicios en Tierra | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Servicios en Tierra">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152222_ba760eb2-a990-481e-a267-67ca605e96d6.png" alt="Personal de rampa recibiendo aeronave al amanecer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solución 04 · Servicios en Tierra</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">Del aterrizaje al despegue: operaciones en tierra con estándares internacionales.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">A medida que crece la demanda de la aviación mundial, aerolíneas y aeropuertos enfrentan una presión cada vez mayor por operar de forma segura y eficiente. LAS provee y coordina servicios en tierra de misión crítica con calidad predecible, medidas de seguridad robustas y altos estándares en todas las operaciones, alineados con las mejores prácticas internacionales del sector, incluido el manual de operaciones en tierra de la IATA (IGOM).</p>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 760px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Solution 04 · Ground Handling</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 50px; line-height: 1.08; margin: 0 0 18px;">From landing to take-off: ground operations to international standards.</h1>
+      <p style="color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.65; margin: 0;">As global aviation demand grows, airlines and airports face increasing pressure to operate safely and efficiently. LAS provides and coordinates mission-critical ground services with predictable quality, robust safety measures and high standards across all operations, aligned with the industry's best international practices, including IATA's Ground Operations Manual (IGOM).</p>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Nuestros servicios</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Servicios al pasajero</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Check-in y puertas de embarque, conexiones y contingencias, atención a pasajeros con movilidad reducida, servicios de seguridad.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Operaciones de rampa</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Movimiento de aeronaves, coordinación de turnaround y supervisión de aerolíneas, carga y descarga, limpieza de aeronaves, control de carga y peso y balance.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Servicios de equipaje</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Manejo de equipaje en plataforma, equipaje rezagado y objetos perdidos.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Carga aérea</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Manejo de carga general y especial, productos perecederos con control de temperatura, servicios express y de comercio electrónico.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Combustible</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Servicios de abastecimiento en plataforma y gestión asociada.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Por qué con LAS</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Personal capacitado bajo estándares internacionales y supervisión permanente de calidad.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Desempeño confiable para servicios de misión crítica, protegiendo la reputación de cada aerolínea que atendemos.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Soluciones a la medida de cada cliente y cada estación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 90px; text-align: center;">
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Solicite una propuesta de servicios para su operación</a>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 60px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 36px;">Our services</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Passenger services</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Check-in and gate services, transfers and irregularity handling, passengers with reduced mobility, security services.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Ramp operations</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Aircraft movement, turnaround coordination and airline supervision, loading and unloading, aircraft cleaning, load control and weight &amp; balance.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Baggage services</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Ramp-side baggage handling, delayed baggage and lost &amp; found.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Air cargo</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">General and special cargo, temperature-controlled perishables, express and e-commerce services.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <h4 style="color: var(--color-accent-800);">Fueling</h4>
+        <p style="font-size: 14px; line-height: 1.65; color: var(--color-neutral-700); margin: 0;">Into-plane fueling services and associated management.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 36px;">Why with LAS</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Staff trained to international standards with permanent quality supervision.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Dependable performance for mission-critical services, protecting the reputation of every airline we serve.</p>
+        </div>
+        <div style="border-left: 1px solid rgba(232,163,61,0.4); padding-left: 22px;">
+          <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.65; margin: 0;">Solutions tailored to each customer and each station.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 90px; text-align: center;">
+    <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Request a service proposal for your operation</a>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

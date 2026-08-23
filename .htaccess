@@ -1,0 +1,14 @@
+# El archivo de configuración lleva la contraseña SMTP: nunca debe servirse.
+<FilesMatch "^las-config(\.example)?\.php$">
+    Require all denied
+</FilesMatch>
+
+# Las librerías del endpoint sólo se incluyen desde send.php.
+RedirectMatch 404 ^/lib/
+
+# Tipos y compresión básicos para los recursos del sitio.
+AddType image/webp .webp
+AddType image/svg+xml .svg
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
+</IfModule>

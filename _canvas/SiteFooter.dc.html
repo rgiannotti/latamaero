@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../ds/styles.css">
+</helmet>
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<footer style="background: #011a3a; font-family: var(--font-body);">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;">
+    <div>
+      <img src="../assets/logo.png" alt="Latam Aero Services" style="height: 56px; display: block; margin-bottom: 18px;">
+      <p style="color: rgba(255,255,255,0.65); font-size: 14px; line-height: 1.6; max-width: 360px; margin: 0;">Soluciones aeronáuticas integrales para América Latina, con pleno cumplimiento de la normativa OACI e IATA.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h6 style="color: #e8a33d; margin-bottom: 6px;">Sitio</h6>
+      <a href="QuienesSomos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Quiénes Somos</a>
+      <a href="Soluciones.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Soluciones</a>
+      <a href="PorQueElegirnos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Por Qué Elegirnos</a>
+      <a href="Contacto.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Contacto</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h6 style="color: #e8a33d; margin-bottom: 6px;">Contacto</h6>
+      <a href="mailto:info@latamaero.ae" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">info@latamaero.ae</a>
+    </div>
+  </div>
+  <div style="border-top: 1px solid rgba(255,255,255,0.12);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; color: rgba(255,255,255,0.45); font-size: 13px;">© 2026 Latam Aero Services. Todos los derechos reservados.</div>
+  </div>
+</footer>
+</sc-if>
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<footer style="background: #011a3a; font-family: var(--font-body);">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;">
+    <div>
+      <img src="../assets/logo.png" alt="Latam Aero Services" style="height: 56px; display: block; margin-bottom: 18px;">
+      <p style="color: rgba(255,255,255,0.65); font-size: 14px; line-height: 1.6; max-width: 360px; margin: 0;">End-to-end aviation solutions for Latin America, in full ICAO and IATA compliance.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h6 style="color: #e8a33d; margin-bottom: 6px;">Site</h6>
+      <a href="QuienesSomos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">About Us</a>
+      <a href="Soluciones.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Solutions</a>
+      <a href="PorQueElegirnos.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Why Us</a>
+      <a href="Contacto.dc.html" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">Contact</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h6 style="color: #e8a33d; margin-bottom: 6px;">Contact</h6>
+      <a href="mailto:info@latamaero.ae" style="color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px;" style-hover="color: #e8a33d;">info@latamaero.ae</a>
+    </div>
+  </div>
+  <div style="border-top: 1px solid rgba(255,255,255,0.12);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; color: rgba(255,255,255,0.45); font-size: 13px;">© 2026 Latam Aero Services. All rights reserved.</div>
+  </div>
+</footer>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: &quot;100%&quot;, &quot;height&quot;: &quot;340px&quot;}, &quot;isEs&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;}, &quot;isEn&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;}}"></script>
+</body>
+</html>

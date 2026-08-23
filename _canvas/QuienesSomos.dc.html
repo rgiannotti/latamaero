@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Quiénes Somos | Latam Aero Services</title>
+<link rel="stylesheet" href="../ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-bg); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent-2-600); }
+</style>
+</helmet>
+<div style="font-family: var(--font-body); color: var(--color-text);" data-screen-label="Quiénes Somos">
+<dc-import name="SiteNav" is-es="{{ isEs }}" is-en="{{ isEn }}" set-es="{{ setEs }}" set-en="{{ setEn }}" hint-size="100%,78px"></dc-import>
+
+<header style="position: relative; background: #011a3a;">
+  <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3H5mTkatcWuEKJDJtaYy9a8mDOM/hf_20260823_152025_6222b60e-8753-4196-bbae-311cbf8efd98.png" alt="Equipo directivo en centro de operaciones aeroportuario" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(1,26,58,0.95) 0%, rgba(1,26,58,0.75) 50%, rgba(1,26,58,0.4) 100%);"></div>
+  <div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 90px 24px 96px;">
+    <sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 700px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">Quiénes Somos</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0;">Un socio integral para la aviación latinoamericana.</h1>
+    </div>
+    </sc-if>
+    <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width: 700px;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px;">
+        <span style="width: 34px; height: 1px; background: #e8a33d;"></span>
+        <span style="color: #e8a33d; font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase;">About Us</span>
+      </div>
+      <h1 style="color: #ffffff; font-size: 52px; line-height: 1.08; margin: 0;">A comprehensive partner for Latin American aviation.</h1>
+    </div>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ isEs }}" hint-placeholder-val="{{ true }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">Nuestra empresa</h6>
+      <h2 style="font-size: 36px; color: var(--color-accent-800);">Tecnología, experiencia y estándares de la aviación mundial.</h2>
+    </div>
+    <div style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800);">
+      <p>Latam Aero Services (LAS) nace con un propósito claro: acercar a América Latina la tecnología, la experiencia y los estándares operativos que hoy definen a la aviación mundial. Trabajamos junto a gobiernos, autoridades de aviación civil, operadores aeroportuarios y aerolíneas para diseñar, implementar y operar soluciones que modernizan el sector aeronáutico de la región.</p>
+      <p style="margin-bottom: 0;">Nuestro modelo es integral: asesoramos en la definición estratégica, integramos tecnología de clase mundial, gestionamos los proyectos llave en mano y acompañamos la operación con soporte continuo y transferencia de conocimiento. No nos limitamos a implementar sistemas; capacitamos a los equipos locales para que gestionen con éxito una infraestructura aeronáutica moderna.</p>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+    <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Misión</div>
+      <p style="font-size: 17px; line-height: 1.7; margin: 10px 0 0; color: var(--color-neutral-800);">Maximizar el valor de la infraestructura aeronáutica de América Latina mediante soluciones tecnológicas, financieras y operativas de clase mundial, generando ingresos sostenibles para los Estados y experiencias superiores para pasajeros y operadores.</p>
+    </div>
+    <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Visión</div>
+      <p style="font-size: 17px; line-height: 1.7; margin: 10px 0 0; color: var(--color-neutral-800);">Ser el referente latinoamericano en modernización aeronáutica: la empresa a la que gobiernos, aeropuertos y aerolíneas recurren cuando quieren transformar su operación con confianza, transparencia y resultados medibles.</p>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 40px;">Nuestros valores</h2>
+      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px;">
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Seguridad</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Operamos bajo estándares de seguridad de nivel bancario, con sistemas auditados y sometidos a pruebas de penetración por firmas externas.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Soberanía</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Respetamos el control soberano de cada Estado sobre sus sistemas y sus datos; trabajamos exclusivamente con tráfico civil.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Cumplimiento</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Cumplimiento estricto de la normativa de la OACI, la IATA y de cada jurisdicción donde operamos.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Transparencia</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Modelos de negocio claros, con métricas verificables y reportes transparentes.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Compromiso regional</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Capacitamos y desarrollamos el talento local en cada proyecto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 90px 24px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 40px;">Nuestro modelo de trabajo</h2>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">Diagnóstico y consultoría</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Evaluamos el potencial del activo aeronáutico y definimos la hoja de ruta junto al cliente.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Diseño e integración</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Seleccionamos e integramos la mejor tecnología disponible a nivel mundial para cada necesidad.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Implementación</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Ejecutamos proyectos llave en mano, con cronogramas concretos y puesta en marcha en semanas, no años.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Operación y acompañamiento</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Soporte continuo, mantenimiento, monitoreo y formación de la fuerza laboral local.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 64px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Agende una reunión</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+<div>
+  <section style="max-width: 1180px; margin: 0 auto; padding: 88px 24px 72px; display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start;">
+    <div>
+      <h6 style="color: var(--color-accent-2-700); margin-bottom: 12px;">Our company</h6>
+      <h2 style="font-size: 36px; color: var(--color-accent-800);">The technology, expertise and standards of world aviation.</h2>
+    </div>
+    <div style="font-size: 17px; line-height: 1.75; color: var(--color-neutral-800);">
+      <p>Latam Aero Services (LAS) was created with a clear purpose: to bring Latin America the technology, expertise and operating standards that define world aviation today. We work alongside governments, civil aviation authorities, airport operators and airlines to design, implement and operate solutions that modernize the region's aviation sector.</p>
+      <p style="margin-bottom: 0;">Our model is end-to-end: we advise on strategy, integrate world-class technology, deliver projects on a turnkey basis and support operations with continuous service and knowledge transfer. We don't just deploy systems; we train local teams to successfully run a modern aviation infrastructure.</p>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+    <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Mission</div>
+      <p style="font-size: 17px; line-height: 1.7; margin: 10px 0 0; color: var(--color-neutral-800);">To maximize the value of Latin America's aviation infrastructure through world-class technological, financial and operational solutions, generating sustainable revenue for States and superior experiences for passengers and operators.</p>
+    </div>
+    <div class="card blueprint" style="padding: 36px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div class="card-kicker" style="color: var(--color-accent-2-700);">Vision</div>
+      <p style="font-size: 17px; line-height: 1.7; margin: 10px 0 0; color: var(--color-neutral-800);">To be Latin America's benchmark in aviation modernization: the company that governments, airports and airlines turn to when they want to transform their operations with confidence, transparency and measurable results.</p>
+    </div>
+  </section>
+
+  <section style="background: #011a3a;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px;">
+      <h2 style="color: #ffffff; font-size: 36px; margin-bottom: 40px;">Our values</h2>
+      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px;">
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Security</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">We operate under bank-grade security standards, with systems audited and penetration-tested by external firms.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Sovereignty</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">We respect each State's sovereign control over its systems and data; we work exclusively with civil traffic.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Compliance</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Strict compliance with ICAO, IATA and local regulations in every jurisdiction where we operate.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Transparency</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">Clear business models, verifiable metrics and transparent reporting.</p>
+        </div>
+        <div style="border-top: 2px solid #e8a33d; padding-top: 18px;">
+          <h4 style="color: #ffffff; font-size: 21px;">Regional commitment</h4>
+          <p style="color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.6; margin: 0;">We train and develop local talent on every project.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 90px 24px;">
+    <h2 style="font-size: 36px; color: var(--color-accent-800); margin-bottom: 40px;">How we work</h2>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;">
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">01</div>
+        <h4 style="color: var(--color-accent-800);">Assessment &amp; consulting</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">We assess the potential of the aviation asset and define the roadmap together with the client.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">02</div>
+        <h4 style="color: var(--color-accent-800);">Design &amp; integration</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">We select and integrate the best technology available worldwide for each need.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">03</div>
+        <h4 style="color: var(--color-accent-800);">Implementation</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">We deliver turnkey projects with concrete timelines — up and running in weeks, not years.</p>
+      </div>
+      <div class="card blueprint" style="padding: 28px;"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family: var(--font-heading); font-weight: 600; font-size: 40px; color: var(--color-accent-2-500); line-height: 1; margin-bottom: 14px;">04</div>
+        <h4 style="color: var(--color-accent-800);">Operation &amp; support</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); margin: 0;">Continuous support, maintenance, monitoring and local workforce training.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 64px;">
+      <a href="Contacto.dc.html" class="blueprint" style="display: inline-block; background: var(--color-accent); color: #ffffff; text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; padding: 15px 34px; border-color: transparent;" style-hover="background: var(--color-accent-700);"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Book a meeting</a>
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<dc-import name="SiteFooter" is-es="{{ isEs }}" is-en="{{ isEn }}" hint-size="100%,340px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;en&quot;, &quot;options&quot;: [&quot;es&quot;, &quot;en&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contenido&quot;}}">
+class Component extends DCLogic {
+  state = { userLang: null };
+  getLang() {
+    let stored = null;
+    try { stored = localStorage.getItem('las-lang'); } catch (e) {}
+    return this.state.userLang || stored || this.props.lang || 'en';
+  }
+  renderVals() {
+    const lang = this.getLang();
+    const set = (l) => () => {
+      try { localStorage.setItem('las-lang', l); } catch (e) {}
+      this.setState({ userLang: l });
+    };
+    return { isEs: lang === 'es', isEn: lang === 'en', setEs: set('es'), setEn: set('en') };
+  }
+}
+</script>
+</body>
+</html>

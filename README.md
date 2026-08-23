@@ -28,8 +28,8 @@ generar, o editar a mano las etiquetas `canonical`, `hreflang` y `og:url`, y
 ## Estructura
 
 ```
-index.html, quienes-somos.html, …    9 páginas en español (raíz)
-en/index.html, en/about-us.html, …   9 páginas en inglés
+index.html, about-us.html, …         9 páginas en inglés (raíz)
+es/index.html, es/quienes-somos.html 9 páginas en español
 ds/styles.css                        sistema de diseño (tokens y componentes)
 assets/css/site.css                  cabecera, pie, formulario y responsive
 assets/css/hover.css                 estados :hover (generado, no editar)
@@ -47,21 +47,25 @@ doc-content.txt                      copia aprobada ES/EN y metadatos SEO
 
 ### Idiomas
 
+**El inglés es el idioma por defecto**: vive en la raíz, así que quien entra en
+el dominio lo ve en inglés sin redirecciones ni JavaScript. El español está en
+`/es/`. El `hreflang x-default` apunta al inglés.
+
 Cada idioma tiene su propia URL, su `<title>` y su meta description, con
 `hreflang` cruzado entre las dos versiones. El botón ES/EN de la cabecera enlaza
 a la página equivalente en el otro idioma.
 
-| Español | English |
+| English (raíz) | Español |
 | --- | --- |
-| `index.html` | `en/index.html` |
-| `quienes-somos.html` | `en/about-us.html` |
-| `soluciones.html` | `en/solutions.html` |
-| `monetizacion-espacio-aereo.html` | `en/airspace-monetization.html` |
-| `tecnologia-aeroportuaria.html` | `en/airport-technology.html` |
-| `sistemas-equipaje.html` | `en/baggage-handling.html` |
-| `servicios-en-tierra.html` | `en/ground-handling.html` |
-| `por-que-elegirnos.html` | `en/why-us.html` |
-| `contacto.html` | `en/contact.html` |
+| `index.html` | `es/index.html` |
+| `about-us.html` | `es/quienes-somos.html` |
+| `solutions.html` | `es/soluciones.html` |
+| `airspace-monetization.html` | `es/monetizacion-espacio-aereo.html` |
+| `airport-technology.html` | `es/tecnologia-aeroportuaria.html` |
+| `baggage-handling.html` | `es/sistemas-equipaje.html` |
+| `ground-handling.html` | `es/servicios-en-tierra.html` |
+| `why-us.html` | `es/por-que-elegirnos.html` |
+| `contact.html` | `es/contacto.html` |
 
 ## Editar el sitio
 

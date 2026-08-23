@@ -27,7 +27,7 @@ Deployment is a plain upload of the repo root. `_canvas/`, `_ds/`, `uploads/`, `
 
 | Layer | Path | Role |
 | --- | --- | --- |
-| Served site | `*.html`, `en/*.html`, `assets/`, `ds/` | What visitors get. 18 generated pages. |
+| Served site | `*.html`, `es/*.html`, `assets/`, `ds/` | What visitors get. 18 generated pages. |
 | Canvas source | `_canvas/*.dc.html` + `_canvas/support.js` | Original design artboards, still openable in the canvas. |
 | Generator | `tools/build.py` | Converts the canvas layer into the served layer. |
 
@@ -44,20 +44,29 @@ work in the HTML only.
 
 ## Page and URL map
 
-Spanish at the root, English under `en/`. Each page carries its own `<title>`, meta description,
-`canonical` and reciprocal `hreflang`. The header ES/EN control links to the counterpart page.
+**English is the default language and lives at the root**; Spanish is under `es/`. That is the whole
+mechanism — no redirect, no JS, no cookie. `hreflang x-default` points at the English URL. Each page
+carries its own `<title>`, meta description, `canonical` and reciprocal `hreflang`. The header ES/EN
+control links to the counterpart page.
 
-| Canvas artboard | Spanish | English |
+In `tools/build.py` this is one line: `depth = "" if lang == "en" else "../"`, plus the output path
+in `build_page`. Flipping the default back would mean flipping both, the `other`/`url_*` pairs, the
+x-default argument, and `$back` in `send.php`.
+
+| Canvas artboard | English (root) | Spanish |
 | --- | --- | --- |
-| `Inicio` | `index.html` | `en/index.html` |
-| `QuienesSomos` | `quienes-somos.html` | `en/about-us.html` |
-| `Soluciones` | `soluciones.html` | `en/solutions.html` |
-| `MonetizacionEspacioAereo` | `monetizacion-espacio-aereo.html` | `en/airspace-monetization.html` |
-| `TecnologiaAeroportuaria` | `tecnologia-aeroportuaria.html` | `en/airport-technology.html` |
-| `SistemasEquipaje` | `sistemas-equipaje.html` | `en/baggage-handling.html` |
-| `ServiciosEnTierra` | `servicios-en-tierra.html` | `en/ground-handling.html` |
-| `PorQueElegirnos` | `por-que-elegirnos.html` | `en/why-us.html` |
-| `Contacto` | `contacto.html` | `en/contact.html` |
+| `Inicio` | `index.html` | `es/index.html` |
+| `QuienesSomos` | `about-us.html` | `es/quienes-somos.html` |
+| `Soluciones` | `solutions.html` | `es/soluciones.html` |
+| `MonetizacionEspacioAereo` | `airspace-monetization.html` | `es/monetizacion-espacio-aereo.html` |
+| `TecnologiaAeroportuaria` | `airport-technology.html` | `es/tecnologia-aeroportuaria.html` |
+| `SistemasEquipaje` | `baggage-handling.html` | `es/sistemas-equipaje.html` |
+| `ServiciosEnTierra` | `ground-handling.html` | `es/servicios-en-tierra.html` |
+| `PorQueElegirnos` | `why-us.html` | `es/por-que-elegirnos.html` |
+| `Contacto` | `contact.html` | `es/contacto.html` |
+
+Regenerating does not delete pages from a previous layout — if the structure changes, remove the
+stale HTML by hand first.
 
 `BASE_URL` in `tools/build.py` (`https://www.latamaeroservices.com`) feeds the absolute URLs in
 `canonical`, `hreflang`, `og:url`, `sitemap.xml` and `robots.txt`. Change it there and regenerate, or

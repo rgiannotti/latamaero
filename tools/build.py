@@ -504,7 +504,7 @@ def build_page(src_name, lang):
     body, _ = drop_block(body, "footer")
     body = unwrap_block(body, "div", "data-screen-label")
 
-    depth = "" if lang == "es" else "../"
+    depth = "" if lang == "en" else "../"
     body = rewrite_tags(body, lang, depth)
     body = rewrite_images(body, depth)
     if src_name == "Contacto":
@@ -512,10 +512,10 @@ def build_page(src_name, lang):
     body = re.sub(r"\n{3,}", "\n\n", body).strip()
 
     title, desc = META[src_name][lang]
-    other = "en/" + SLUG[src_name]["en"] if lang == "es" else "../" + SLUG[src_name]["es"]
+    other = ("es/" + SLUG[src_name]["es"]) if lang == "en" else ("../" + SLUG[src_name]["en"])
     clean = lambda sl: "" if sl == "index.html" else sl
-    url_es = "%s/%s" % (BASE_URL, clean(SLUG[src_name]["es"]))
-    url_en = "%s/en/%s" % (BASE_URL, clean(SLUG[src_name]["en"]))
+    url_en = "%s/%s" % (BASE_URL, clean(SLUG[src_name]["en"]))
+    url_es = "%s/es/%s" % (BASE_URL, clean(SLUG[src_name]["es"]))
     canonical = url_es if lang == "es" else url_en
 
     esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;")
@@ -549,7 +549,7 @@ def build_page(src_name, lang):
 <link rel="stylesheet" href="%sassets/css/hover.css">
 </head>
 <body>
-""" % (lang, esc(title), esc(desc), canonical, url_es, url_en, url_es,
+""" % (lang, esc(title), esc(desc), canonical, url_es, url_en, url_en,
        esc(title), esc(desc), canonical, BASE_URL,
        "es_419" if lang == "es" else "en_US",
        depth, depth, depth, depth, depth)
@@ -564,8 +564,8 @@ def build_page(src_name, lang):
            + '  <script src="%sassets/js/site.js" defer></script>\n' % depth
            + "</body>\n</html>\n")
 
-    out_path = os.path.join(ROOT, SLUG[src_name][lang]) if lang == "es" \
-        else os.path.join(ROOT, "en", SLUG[src_name][lang])
+    out_path = os.path.join(ROOT, SLUG[src_name][lang]) if lang == "en" \
+        else os.path.join(ROOT, "es", SLUG[src_name][lang])
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(doc)
@@ -576,11 +576,10 @@ def write_sitemap():
     clean = lambda sl: "" if sl == "index.html" else sl
     rows = []
     for src, _, _, _ in PAGES:
-        es = "%s/%s" % (BASE_URL, clean(SLUG[src]["es"]))
-        en = "%s/en/%s" % (BASE_URL, clean(SLUG[src]["en"]))
+        en = "%s/%s" % (BASE_URL, clean(SLUG[src]["en"]))
+        es = "%s/es/%s" % (BASE_URL, clean(SLUG[src]["es"]))
         prio = "1.0" if src == "Inicio" else "0.8"
-        for url, alt_self, alt_other, code, other_code in (
-                (es, es, en, "es", "en"), (en, en, es, "en", "es")):
+        for url in (en, es):
             rows.append(
                 "  <url>\n"
                 "    <loc>%s</loc>\n"
@@ -589,7 +588,7 @@ def write_sitemap():
                 '    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>\n'
                 "    <changefreq>monthly</changefreq>\n"
                 "    <priority>%s</priority>\n"
-                "  </url>" % (url, es, en, es, prio))
+                "  </url>" % (url, es, en, en, prio))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

@@ -127,13 +127,12 @@ function las_respond(bool $ok, string $message, int $status, string $lang, array
     }
 
     // Sin JavaScript: se devuelve una página de confirmación con el estilo del sitio.
-    $back = $lang === 'en' ? 'en/contact.html' : 'contacto.html';
+    $back = $lang === 'en' ? 'contact.html' : 'es/contacto.html';
     $backLabel = $lang === 'en' ? 'Back to the website' : 'Volver al sitio';
     $title = $ok
         ? ($lang === 'en' ? 'Message sent' : 'Mensaje enviado')
         : ($lang === 'en' ? 'Message not sent' : 'No se pudo enviar el mensaje');
     $esc = static fn(string $s): string => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
-    $prefix = $lang === 'en' ? '' : '';
 
     header('Content-Type: text/html; charset=utf-8');
     echo '<!DOCTYPE html><html lang="' . $esc($lang) . '"><head><meta charset="utf-8">'
@@ -148,7 +147,7 @@ function las_respond(bool $ok, string $message, int $status, string $lang, array
         . 'text-transform:uppercase;letter-spacing:.06em;font-size:14px;font-weight:600}'
         . 'a:hover{background:#2b446e}</style></head><body><main>'
         . '<h1>' . $esc($title) . '</h1><p>' . $esc($message) . '</p>'
-        . '<a href="' . $esc($prefix . $back) . '">' . $esc($backLabel) . '</a>'
+        . '<a href="' . $esc($back) . '">' . $esc($backLabel) . '</a>'
         . '</main></body></html>';
     exit;
 }

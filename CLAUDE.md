@@ -154,11 +154,29 @@ first and the JPG as `src`. The first image of each page gets `fetchpriority="hi
 `loading="lazy"`.
 
 These are the AI-generated reference images from §10 of `doc-content.txt`, downloaded from the original
-CloudFront URLs. **They are placeholders meant to be replaced with real photography.** Several still
-contain garbled AI lettering (control-tower facade signage, flight-board rows, aircraft livery); the
-worst offenders on the hero and the control tower were removed by cropping and by reconstructing the
-sky. `tools/build.py` still maps the original CloudFront URLs to local filenames via the `IMAGES` dict,
-so the canvas sources keep their remote URLs.
+CloudFront URLs. **They are placeholders meant to be replaced with real photography.**
+
+Garbled AI lettering was the recurring defect. Fixes applied so far, all retouched in place at 1920px
+with the WebP pair regenerated:
+
+- `hero-avion-atardecer` — worst offenders cropped out, sky reconstructed.
+- `pantallas-fids` — every flight-board row was nonsense text. A gradient-masked Gaussian blur over the
+  upper 80 % of the frame turns the boards into a shallow-depth-of-field background; no character is
+  legible any more.
+- `torre-control` — pseudo-CJK glyphs on the tower facade were cloned out with a strip of the same
+  panel at the same height (preserving seams and texture), and the invented airline livery on the
+  fuselage was replaced by cloned clean fuselage. Do NOT blur that livery instead: a blurred rectangle
+  over the aircraft reads as censorship and looks worse than the defect.
+
+Still open: the two aircraft tails in `torre-control` carry an invented pinwheel insignia — a shape,
+not text, so it was left alone, but a real photograph would settle it.
+
+Image generation via the `corporate-presentations` skill's `scripts/generate_image.py` is **not
+currently available**: all three Nano Banana models return HTTP 429 with `limit: 0` for the free tier,
+so the project behind `GEMINI_API_KEY` needs billing enabled before regeneration is possible.
+
+`tools/build.py` still maps the original CloudFront URLs to local filenames via the `IMAGES` dict, so
+the canvas sources keep their remote URLs.
 
 ## Content source of truth
 

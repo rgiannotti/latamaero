@@ -27,20 +27,20 @@ Deployment is a plain upload of the repo root. `_canvas/`, `_ds/`, `uploads/`, `
 
 | Layer | Path | Role |
 | --- | --- | --- |
-| Served site | `*.html`, `es/*.html`, `assets/`, `ds/` | What visitors get. 18 generated pages. |
-| Canvas source | `_canvas/*.dc.html` + `_canvas/support.js` | Original design artboards, still openable in the canvas. |
-| Generator | `tools/build.py` | Converts the canvas layer into the served layer. |
+| Served site | `*.html`, `es/*.html`, `assets/`, `ds/` | What visitors get. 16 hand-maintained pages. |
+| Canvas source | `_canvas/*.dc.html` + `_canvas/support.js` | **Historical.** The original design artboards, describing the retired four-vertical layout. |
+| Generator | `tools/build.py` | **Historical.** Do not run it. |
 
-`python3 tools/build.py` **overwrites all 18 HTML files** from `_canvas/`. Any hand-edit to the generated
-HTML is lost. So:
+**The two layers have diverged and the served HTML is now the only source of truth.** The August 2026
+restructure (four verticals → three service categories, removal of the confidential airspace-monetization
+line) was applied directly to the HTML. `_canvas/` and `tools/build.py` still describe the old nine-page,
+four-vertical site; running `python3 tools/build.py` would resurrect the deleted pages, the ICAO/IATA
+compliance claims and the NavPass statistics. So:
 
-- Content or one-off markup change → edit the `.html` directly, **and its counterpart in the other
-  language**. Do not re-run the generator afterwards.
-- Nav, footer, `<head>`, or anything repeated across all pages → edit `tools/build.py` (`nav_html`,
-  `footer_html`, the `head` template in `build_page`) and regenerate.
-
-If the two layers have already diverged through hand-editing, treat `tools/build.py` as historical and
-work in the HTML only.
+- Any change → edit the `.html` directly, **and its counterpart in the other language**.
+- Nav, footer or `<head>` changes repeat across 16 files; script them rather than editing by hand, and
+  verify the ES and EN copies afterwards.
+- `sitemap.xml` is likewise maintained by hand now.
 
 ## Page and URL map
 
@@ -49,29 +49,31 @@ mechanism — no redirect, no JS, no cookie. `hreflang x-default` points at the 
 carries its own `<title>`, meta description, `canonical` and reciprocal `hreflang`. The header ES/EN
 control links to the counterpart page.
 
-In `tools/build.py` this is one line: `depth = "" if lang == "en" else "../"`, plus the output path
-in `build_page`. Flipping the default back would mean flipping both, the `other`/`url_*` pairs, the
-x-default argument, and `$back` in `send.php`.
+Flipping the default back would mean flipping every `canonical`/`hreflang` pair, the x-default
+target, the relative `../` prefixes and `$back` in `send.php`.
 
-| Canvas artboard | English (root) | Spanish |
+| Page | English (root) | Spanish |
 | --- | --- | --- |
-| `Inicio` | `index.html` | `es/index.html` |
-| `QuienesSomos` | `about-us.html` | `es/quienes-somos.html` |
-| `Soluciones` | `solutions.html` | `es/soluciones.html` |
-| `MonetizacionEspacioAereo` | `airspace-monetization.html` | `es/monetizacion-espacio-aereo.html` |
-| `TecnologiaAeroportuaria` | `airport-technology.html` | `es/tecnologia-aeroportuaria.html` |
-| `SistemasEquipaje` | `baggage-handling.html` | `es/sistemas-equipaje.html` |
-| `ServiciosEnTierra` | `ground-handling.html` | `es/servicios-en-tierra.html` |
-| `PorQueElegirnos` | `why-us.html` | `es/por-que-elegirnos.html` |
-| `Contacto` | `contact.html` | `es/contacto.html` |
+| Home | `index.html` | `es/index.html` |
+| About Us | `about-us.html` | `es/quienes-somos.html` |
+| Solutions | `solutions.html` | `es/soluciones.html` |
+| Airport Operations | `airport-operations.html` | `es/operaciones-aeroportuarias.html` |
+| Airside Operations | `airside-operations.html` | `es/operaciones-lado-aire.html` |
+| Aero Systems | `aero-systems.html` | `es/sistemas-aeronauticos.html` |
+| Why Us | `why-us.html` | `es/por-que-elegirnos.html` |
+| Contact | `contact.html` | `es/contacto.html` |
 
-Regenerating does not delete pages from a previous layout — if the structure changes, remove the
-stale HTML by hand first.
+Retired in the August 2026 restructure, and **not to be reinstated**: `airspace-monetization.html`,
+`airport-technology.html`, `baggage-handling.html`, `ground-handling.html` and their `es/`
+counterparts. No redirects exist for them; add them to `.htaccess` if the old URLs were ever indexed.
 
-`BASE_URL` in `tools/build.py` (`https://www.latamaeroservices.com`) feeds the absolute URLs in
-`canonical`, `hreflang`, `og:url`, `sitemap.xml` and `robots.txt`. Change it there and regenerate, or
-edit those by hand. Note the mismatch: the contact address is `info@latamaero.ae` while `BASE_URL`
-still says `latamaeroservices.com` — unconfirmed which domain the site will actually run on.
+The absolute URLs in `canonical`, `hreflang`, `og:url`, `sitemap.xml` and `robots.txt` all hardcode
+`https://latamaero.ae` — the confirmed production domain, matching the `info@latamaero.ae` contact
+address and the `mail.latamaero.ae` SMTP host. They are edited by hand.
+
+**Canonical host is the apex, not `www`.** Both `latamaero.ae` and `www.latamaero.ae` answer on the
+server, so `.htaccess` 301s `www` to the apex to stop the two serving duplicate content. If the site is
+ever meant to live at `www`, that redirect and all 16 pages' absolute URLs have to flip together.
 
 ## CSS layers
 
@@ -160,17 +162,34 @@ so the canvas sources keep their remote URLs.
 
 ## Content source of truth
 
-`doc-content.txt` is the approved bilingual copy deck (exported from `uploads/*.docx`). Take page copy
-from it verbatim rather than writing new marketing text. It also carries:
+`doc-content.txt` is the approved bilingual copy deck (exported from `uploads/*.docx`). Its structure
+predates the August 2026 restructure, so it describes four verticals and one of them — airspace
+monetization — must never be published. Take wording from it where it still maps onto the three current
+categories; do not lift its page structure. It also carries:
 
-- §0 — site map, tone rules, and an explicit ban on publishing commercial-proposal confidentials
-  (revenue-share percentages, banking structures, contract terms) and on naming third-party vendor brands.
-- §9 — per-page ES/EN `<title>` and meta description strings, for the five pages it covers. The other
-  four pages' metadata lives in the `META` dict in `tools/build.py`.
+- §0 — tone rules, and an explicit ban on publishing commercial-proposal confidentials (revenue-share
+  percentages, banking structures, contract terms) and on naming third-party vendor brands.
+- §9 — per-page ES/EN `<title>` and meta description strings for the retired page set. The live metadata
+  is in each `.html` file.
 - §10 — the canonical CloudFront URLs for the reference photography.
 
-Tone is institutional and technical (ICAO/OACI and IATA compliance, "socio estratégico"), never
-aggressive sales language.
+Tone is institutional and technical ("socio estratégico"), never aggressive sales language.
+
+### Claims the site must not make
+
+Set by the client's `Website Notes` (August 2026) and non-negotiable:
+
+- **No ICAO/OACI or IATA compliance claims.** LAS is not registered with either body. Nothing may be
+  described as ICAO-compliant, IATA-standard or IGOM-aligned — not the company, not its services, not
+  the third-party equipment it would resupply. "Aligned with the industry's international best
+  practices" is the approved substitute.
+- **Nothing about airspace monetization, overflight fee recovery or NavPass.** The NavPass agreement is
+  under strict confidentiality. The 360° visibility, 99 %+ accuracy and zero-upfront-investment figures
+  belong to NavPass and cannot be presented as LAS's.
+- **No claim of direct operational experience**, and no vendor brand names. LAS would source equipment
+  and technology from leading aviation manufacturers; overstating the relationship gets noticed fast.
+- **No borrowed copy or imagery from other companies' sites.** Photography is AI-generated for exactly
+  this reason.
 
 ## Canvas layer details
 

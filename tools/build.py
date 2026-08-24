@@ -1,6 +1,18 @@
 #!/usr/bin/env python3
-"""Convierte los artboards .dc.html del canvas de Claude Design en un sitio
-estatico normal: una pagina HTML por idioma, sin runtime, sin React."""
+"""HISTORICO - NO EJECUTAR.
+
+Convertia los artboards .dc.html del canvas de Claude Design en un sitio
+estatico normal: una pagina HTML por idioma, sin runtime, sin React.
+
+Quedo obsoleto con la reestructuracion de agosto de 2026 (cuatro verticales ->
+tres categorias de servicio). Describe el sitio anterior: si se ejecuta,
+reescribe las 16 paginas servidas y resucita las paginas eliminadas
+(airspace-monetization, airport-technology, baggage-handling, ground-handling),
+las afirmaciones de cumplimiento OACI/IATA y las estadisticas de NavPass, que no
+pueden publicarse. El HTML servido es la unica fuente de verdad; ver CLAUDE.md.
+"""
+
+raise SystemExit(__doc__)
 
 import os
 import re

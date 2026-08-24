@@ -2,146 +2,130 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.latamaeroservices.com/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/"/>
+    <loc>https://latamaero.ae/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/"/>
+    <loc>https://latamaero.ae/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/about-us.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/quienes-somos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/about-us.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/about-us.html"/>
+    <loc>https://latamaero.ae/about-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/quienes-somos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/about-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/about-us.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/quienes-somos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/quienes-somos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/about-us.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/about-us.html"/>
+    <loc>https://latamaero.ae/es/quienes-somos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/quienes-somos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/about-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/about-us.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/soluciones.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/solutions.html"/>
+    <loc>https://latamaero.ae/solutions.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/soluciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/solutions.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/soluciones.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/soluciones.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/solutions.html"/>
+    <loc>https://latamaero.ae/es/soluciones.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/soluciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/solutions.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/airspace-monetization.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/monetizacion-espacio-aereo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/airspace-monetization.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/airspace-monetization.html"/>
+    <loc>https://latamaero.ae/airport-operations.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/operaciones-aeroportuarias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/airport-operations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/airport-operations.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/monetizacion-espacio-aereo.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/monetizacion-espacio-aereo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/airspace-monetization.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/airspace-monetization.html"/>
+    <loc>https://latamaero.ae/es/operaciones-aeroportuarias.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/operaciones-aeroportuarias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/airport-operations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/airport-operations.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/airport-technology.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/tecnologia-aeroportuaria.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/airport-technology.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/airport-technology.html"/>
+    <loc>https://latamaero.ae/airside-operations.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/operaciones-lado-aire.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/airside-operations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/airside-operations.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/tecnologia-aeroportuaria.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/tecnologia-aeroportuaria.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/airport-technology.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/airport-technology.html"/>
+    <loc>https://latamaero.ae/es/operaciones-lado-aire.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/operaciones-lado-aire.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/airside-operations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/airside-operations.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/baggage-handling.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/sistemas-equipaje.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/baggage-handling.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/baggage-handling.html"/>
+    <loc>https://latamaero.ae/aero-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/sistemas-aeronauticos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/aero-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/aero-systems.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/sistemas-equipaje.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/sistemas-equipaje.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/baggage-handling.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/baggage-handling.html"/>
+    <loc>https://latamaero.ae/es/sistemas-aeronauticos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/sistemas-aeronauticos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/aero-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/aero-systems.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/ground-handling.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/servicios-en-tierra.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/ground-handling.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/ground-handling.html"/>
+    <loc>https://latamaero.ae/why-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/por-que-elegirnos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/why-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/why-us.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/servicios-en-tierra.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/servicios-en-tierra.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/ground-handling.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/ground-handling.html"/>
+    <loc>https://latamaero.ae/es/por-que-elegirnos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/por-que-elegirnos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/why-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/why-us.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/why-us.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/por-que-elegirnos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/why-us.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/why-us.html"/>
+    <loc>https://latamaero.ae/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/contact.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.latamaeroservices.com/es/por-que-elegirnos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/por-que-elegirnos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/why-us.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/why-us.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.latamaeroservices.com/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/contact.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.latamaeroservices.com/es/contacto.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.latamaeroservices.com/es/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.latamaeroservices.com/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.latamaeroservices.com/contact.html"/>
+    <loc>https://latamaero.ae/es/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://latamaero.ae/es/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latamaero.ae/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latamaero.ae/contact.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

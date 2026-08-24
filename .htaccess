@@ -1,3 +1,27 @@
+# --------------------------------------------------------------- dominio ---
+# El sitio vive en el apex latamaero.ae. El servidor tambien responde en
+# www.latamaero.ae, asi que se redirige para no servir contenido duplicado.
+# Si alguna vez el sitio pasa a www, hay que invertir esta regla Y las URLs
+# absolutas (canonical/hreflang/og:url) de las 16 paginas y del sitemap.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^www\.latamaero\.ae$ [NC]
+    RewriteRule ^(.*)$ https://latamaero.ae/$1 [R=301,L]
+</IfModule>
+
+# ------------------------------------------------------------- redirects ---
+# Paginas retiradas en la reestructuracion de agosto de 2026 (cuatro
+# verticales -> tres categorias). Se envian a su sucesora tematica.
+# airspace-monetization no tiene sucesora: la linea dejo de publicarse.
+Redirect 301 /airspace-monetization.html          /solutions.html
+Redirect 301 /airport-technology.html             /aero-systems.html
+Redirect 301 /baggage-handling.html               /airport-operations.html
+Redirect 301 /ground-handling.html                /airside-operations.html
+Redirect 301 /es/monetizacion-espacio-aereo.html  /es/soluciones.html
+Redirect 301 /es/tecnologia-aeroportuaria.html    /es/sistemas-aeronauticos.html
+Redirect 301 /es/sistemas-equipaje.html           /es/operaciones-aeroportuarias.html
+Redirect 301 /es/servicios-en-tierra.html         /es/operaciones-lado-aire.html
+
 # El archivo de configuración lleva la contraseña SMTP: nunca debe servirse.
 <FilesMatch "^las-config(\.example)?\.php$">
     Require all denied

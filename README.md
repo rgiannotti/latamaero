@@ -23,7 +23,7 @@ Sí hacen falta `send.php`, `lib/`, `.htaccess` y el archivo de credenciales
 
 Antes de publicar, ajustar el dominio en `tools/build.py` (`BASE_URL`) y volver a
 generar, o editar a mano las etiquetas `canonical`, `hreflang` y `og:url`, y
-`sitemap.xml` / `robots.txt`. Ahora apuntan a `https://www.latamaeroservices.com`.
+`sitemap.xml` / `robots.txt`. Ahora apuntan a `https://latamaero.ae`.
 
 ## Estructura
 
@@ -129,7 +129,7 @@ Requisitos del hosting: PHP 7.4 o superior con `openssl` (estándar en cPanel).
 - **Datos de contacto**: el teléfono sigue como «por confirmar» en
   `contacto.html` / `en/contact.html`. Las oficinas figuran como Dubái y
   Venezuela, sin dirección postal.
-- **Dominio**: `BASE_URL` sigue en `https://www.latamaeroservices.com`, pero el
+- **Dominio**: `BASE_URL` sigue en `https://latamaero.ae`, pero el
   correo de contacto es `@latamaero.ae`. Si el dominio del sitio va a ser
   `latamaero.ae`, hay que cambiar `BASE_URL` en `tools/build.py` y regenerar:
   afecta a `canonical`, `hreflang`, `og:url`, `sitemap.xml` y `robots.txt`.
